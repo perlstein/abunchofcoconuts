@@ -14032,7 +14032,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/summonsign",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-29",
@@ -51830,7 +51830,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/117643/destinations/676139.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-29",
@@ -69889,7 +69889,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/godsplaining/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-29",
@@ -74153,7 +74153,7 @@
           "last_published": "2026-11-28",
           "schedule": null,
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": null,
           "podcast_guid": null,
           "metadata_observed_on": null,
