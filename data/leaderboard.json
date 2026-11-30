@@ -875,7 +875,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/WMA5906784476",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -17415,7 +17415,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/LEME6986128900",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -26091,7 +26091,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/dsRkzy_Y",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -38492,7 +38492,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/a858b0a5-e5e6-4a14-9717-a70b010facc1/8efe7a01-f389-4558-a6dd-ab7500f41c63/9953580c-8af0-4754-b0e9-ab7500f41c84/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -78761,7 +78761,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.redcircle.com/2ff6b0e7-2516-44e6-a53c-26f8a68e5565",
           "podcast_guid": "2ff6b0e7-2516-44e6-a53c-26f8a68e5565",
           "metadata_observed_on": "2026-11-30",
@@ -80729,7 +80729,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.captivate.fm/yellowjackets-wtf/",
           "podcast_guid": "50683d0e-bf33-5dd1-8995-bf30f28a49ce",
           "metadata_observed_on": "2026-11-30",
