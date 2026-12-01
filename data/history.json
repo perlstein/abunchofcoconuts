@@ -30887,90 +30887,90 @@
     },
     {
       "date": "2026-11-30",
-      "total_shows": 1706,
+      "total_shows": 1705,
       "platforms": [
         {
           "name": "Megaphone",
-          "count": 444,
-          "share": 26.0,
+          "count": 456,
+          "share": 26.7,
           "rank": 1
         },
         {
           "name": "Simplecast",
-          "count": 219,
-          "share": 12.8,
+          "count": 214,
+          "share": 12.6,
           "rank": 2
         },
         {
           "name": "Omny / Triton",
-          "count": 133,
-          "share": 7.8,
+          "count": 135,
+          "share": 7.9,
           "rank": 3
         },
         {
           "name": "Art19",
-          "count": 129,
-          "share": 7.6,
+          "count": 131,
+          "share": 7.7,
           "rank": 4
         },
         {
           "name": "Libsyn",
-          "count": 115,
-          "share": 6.7,
+          "count": 113,
+          "share": 6.6,
           "rank": 5
         },
         {
           "name": "Acast",
-          "count": 108,
-          "share": 6.3,
+          "count": 111,
+          "share": 6.5,
           "rank": 6
         },
         {
           "name": "Audioboom",
-          "count": 47,
-          "share": 2.8,
+          "count": 53,
+          "share": 3.1,
           "rank": 7
         },
         {
-          "name": "Other/Self-Hosted",
-          "count": 46,
-          "share": 2.7,
+          "name": "AmperWave (Audacy)",
+          "count": 44,
+          "share": 2.6,
           "rank": 8
         },
         {
-          "name": "AmperWave (Audacy)",
-          "count": 42,
-          "share": 2.5,
+          "name": "Conflicting observations",
+          "count": 39,
+          "share": 2.3,
           "rank": 9
         },
         {
-          "name": "Spreaker",
-          "count": 40,
-          "share": 2.3,
+          "name": "Podbean",
+          "count": 37,
+          "share": 2.2,
           "rank": 10
         },
         {
-          "name": "Spotify/Anchor",
-          "count": 39,
-          "share": 2.3,
+          "name": "Other/Self-Hosted",
+          "count": 36,
+          "share": 2.1,
           "rank": 11
         },
         {
-          "name": "Conflicting observations",
-          "count": 38,
-          "share": 2.2,
+          "name": "Spreaker",
+          "count": 36,
+          "share": 2.1,
           "rank": 12
         },
         {
-          "name": "Unknown",
+          "name": "Spotify/Anchor",
           "count": 35,
           "share": 2.1,
           "rank": 13
         },
         {
-          "name": "Podbean",
-          "count": 34,
-          "share": 2.0,
+          "name": "Unknown",
+          "count": 35,
+          "share": 2.1,
           "rank": 14
         },
         {
@@ -30980,39 +30980,39 @@
           "rank": 15
         },
         {
-          "name": "PRX",
-          "count": 24,
-          "share": 1.4,
+          "name": "Blubrry",
+          "count": 20,
+          "share": 1.2,
           "rank": 16
         },
         {
           "name": "Transistor",
-          "count": 19,
-          "share": 1.1,
+          "count": 20,
+          "share": 1.2,
           "rank": 17
         },
         {
-          "name": "BBC",
-          "count": 18,
+          "name": "PRX",
+          "count": 19,
           "share": 1.1,
           "rank": 18
         },
         {
-          "name": "Blubrry",
-          "count": 18,
-          "share": 1.1,
+          "name": "RedCircle",
+          "count": 16,
+          "share": 0.9,
           "rank": 19
         },
         {
-          "name": "RedCircle",
-          "count": 17,
-          "share": 1.0,
+          "name": "BBC",
+          "count": 14,
+          "share": 0.8,
           "rank": 20
         },
         {
           "name": "Barstool Sports",
-          "count": 13,
-          "share": 0.8,
+          "count": 12,
+          "share": 0.7,
           "rank": 21
         },
         {
@@ -31022,19 +31022,19 @@
           "rank": 22
         },
         {
-          "name": "Fireside",
-          "count": 9,
-          "share": 0.5,
+          "name": "SoundCloud",
+          "count": 10,
+          "share": 0.6,
           "rank": 23
         },
         {
-          "name": "SoundCloud",
+          "name": "American Public Media",
           "count": 9,
           "share": 0.5,
           "rank": 24
         },
         {
-          "name": "American Public Media",
+          "name": "Fireside",
           "count": 8,
           "share": 0.5,
           "rank": 25
@@ -31047,14 +31047,14 @@
         },
         {
           "name": "RSS.com",
-          "count": 5,
-          "share": 0.3,
+          "count": 8,
+          "share": 0.5,
           "rank": 27
         },
         {
           "name": "TWiT",
-          "count": 5,
-          "share": 0.3,
+          "count": 6,
+          "share": 0.4,
           "rank": 28
         },
         {
@@ -31064,31 +31064,31 @@
           "rank": 29
         },
         {
-          "name": "PodToo",
+          "name": "SoundStack",
           "count": 4,
           "share": 0.2,
           "rank": 30
         },
         {
-          "name": "Castos",
+          "name": "Fountain",
           "count": 3,
           "share": 0.2,
           "rank": 31
         },
         {
-          "name": "Fountain",
+          "name": "Ximalaya",
           "count": 3,
           "share": 0.2,
           "rank": 32
         },
         {
-          "name": "SoundStack",
-          "count": 3,
-          "share": 0.2,
+          "name": "Castos",
+          "count": 2,
+          "share": 0.1,
           "rank": 33
         },
         {
-          "name": "Castbox",
+          "name": "PodToo",
           "count": 2,
           "share": 0.1,
           "rank": 34
@@ -31100,19 +31100,19 @@
           "rank": 35
         },
         {
-          "name": "Ximalaya",
+          "name": "iHeart / Triton",
           "count": 2,
           "share": 0.1,
           "rank": 36
         },
         {
-          "name": "iHeart / Triton",
-          "count": 2,
+          "name": "Beamly",
+          "count": 1,
           "share": 0.1,
           "rank": 37
         },
         {
-          "name": "Beamly",
+          "name": "Castbox",
           "count": 1,
           "share": 0.1,
           "rank": 38
@@ -31136,64 +31136,52 @@
           "rank": 41
         },
         {
-          "name": "Kajabi",
+          "name": "Pinecast",
           "count": 1,
           "share": 0.1,
           "rank": 42
         },
         {
-          "name": "Pinecast",
+          "name": "Podcastle",
           "count": 1,
           "share": 0.1,
           "rank": 43
         },
         {
-          "name": "Podcast.co",
+          "name": "Podetize",
           "count": 1,
           "share": 0.1,
           "rank": 44
         },
         {
-          "name": "Podcastle",
+          "name": "Riverside",
           "count": 1,
           "share": 0.1,
           "rank": 45
         },
         {
-          "name": "Podetize",
+          "name": "SVMAudio",
           "count": 1,
           "share": 0.1,
           "rank": 46
         },
         {
-          "name": "Riverside",
+          "name": "Subsplash",
           "count": 1,
           "share": 0.1,
           "rank": 47
         },
         {
-          "name": "SVMAudio",
+          "name": "Substack",
           "count": 1,
           "share": 0.1,
           "rank": 48
         },
         {
-          "name": "Subsplash",
-          "count": 1,
-          "share": 0.1,
-          "rank": 49
-        },
-        {
-          "name": "Substack",
-          "count": 1,
-          "share": 0.1,
-          "rank": 50
-        },
-        {
           "name": "Thmanyah",
           "count": 1,
           "share": 0.1,
-          "rank": 51
+          "rank": 49
         }
       ]
     }
