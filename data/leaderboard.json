@@ -4743,7 +4743,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/RGP1868482538",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -20220,7 +20220,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/SBP1988018657",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-01",
@@ -54083,7 +54083,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/6abc23956ffb28f8d6e492f7",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -56689,7 +56689,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://my.slate.com/podcasts/feeds/what-next/",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-01",
@@ -59857,7 +59857,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://audioboom.com/channels/5178191.rss",
           "podcast_guid": "bc0f99de-7503-54a6-a074-ec2e727ddce4",
           "metadata_observed_on": "2026-12-01",
@@ -65443,7 +65443,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/justrollwithit/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-11-30",
@@ -74627,7 +74627,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.buzzsprout.com/2506061.rss",
           "podcast_guid": "5e15e65b-fd7a-52a1-8bc9-ad4b253efd55",
           "metadata_observed_on": "2026-12-01",
@@ -82583,7 +82583,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://media.rss.com/abraham-hicks/feed.xml",
           "podcast_guid": "034b314d-ebbc-533f-9bd5-4c8adfe4aeff",
           "metadata_observed_on": "2026-11-30",
@@ -82835,7 +82835,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://media.rss.com/ai-chat-podcast/feed.xml",
           "podcast_guid": "02d6e54d-fc6a-556f-afa6-c3896136500c",
           "metadata_observed_on": "2026-12-01",
