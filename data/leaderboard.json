@@ -14893,7 +14893,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.introcast.io/1440000749/feeds.megaphone.fm/GLSS9170932758",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-04",
@@ -39170,7 +39170,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/ab244692-de96-4ecd-a44e-ae2e01440363/d987c916-be49-47ea-934c-ae2e0144036d/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-04",
@@ -75139,7 +75139,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://lris.com/category/podcasts/first_thurs/feed/?wpmfeedkey=1%3B7b9e4d44b87db2b2804fdda2d34f9fa7",
           "podcast_guid": "44506714-8204-5eaf-8a6c-9fc84b2d2a19",
           "metadata_observed_on": "2026-12-04",
