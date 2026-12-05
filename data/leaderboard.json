@@ -59357,7 +59357,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://www.dvidshub.net/rss/podcast/591",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-05",
@@ -65037,7 +65037,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://rss.amperwave.net/v2/feed/audacynetwork/b32fa24f4cd6312ace5c6c6b8edf7e19",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-05",
@@ -74864,7 +74864,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://www.hoyhablamos.com/category/podcast/feed/",
           "podcast_guid": "100a409e-9b85-5e95-963a-e306af8e7c1c",
           "metadata_observed_on": "2026-12-05",
