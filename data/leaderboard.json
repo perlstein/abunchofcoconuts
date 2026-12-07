@@ -12389,7 +12389,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/SBP1956326835",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
@@ -16726,7 +16726,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/TMGP4719429402",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
@@ -21826,7 +21826,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/ADL9054899553",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
@@ -38899,7 +38899,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/44c6e42b-f663-4492-888d-ae330034680f/40b7ab93-19e3-455f-8fd2-ae3300346819/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
@@ -39199,7 +39199,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/291fe8ed-f80d-4107-9ee1-b34c015266d0/51f38aeb-0341-43f7-a21b-b34c01526b07/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
@@ -59401,7 +59401,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.firstory.me/rss/user/ckotfh6eqeyzq0831l6nk9y9w",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-07",
