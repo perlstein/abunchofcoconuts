@@ -6799,7 +6799,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/thenorthmansoath",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -23896,7 +23896,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://video-api.shdsvc.dowjones.io/api/podcasts/barron%27s%20live%20conference%20calls/feed",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -37062,7 +37062,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4afc18d9-3791-4d8c-bf63-b2d10125f915/b89cce21-0d7c-4f63-b89a-b2d1012624b4/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -41570,7 +41570,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://rss.art19.com/a-great-book-with-barack-obama",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -45226,7 +45226,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.art19.com/no-skip-christmas",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -53388,7 +53388,7 @@
             "trend": "steady"
           },
           "rss_video": "mp4",
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://rss.libsyn.com/shows/489077/destinations/4172786.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -58148,7 +58148,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/b25a13c9-86ff-4627-9d5c-f062fe6aaa97",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -72578,7 +72578,7 @@
             "trend": "steady"
           },
           "rss_video": "mp4",
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feed.podbean.com/eyeonthemarket/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -77238,7 +77238,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.transistor.fm/the-brian-buffini-show",
           "podcast_guid": "27ec56ea-458e-5131-af6d-724449883172",
           "metadata_observed_on": "2026-12-10",
