@@ -56550,7 +56550,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/9190bee0-95f3-400b-842d-3232974654ec",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -63074,7 +63074,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.speakeasystudio.ai/feeds/qPYaQgsSrUzOvPtN/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-10",
@@ -76824,7 +76824,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://curiouscity.podcasts.wbez.org/",
           "podcast_guid": "cf01ddd9-595a-50ee-978f-2aabdb1a35e7",
           "metadata_observed_on": "2026-12-10",
