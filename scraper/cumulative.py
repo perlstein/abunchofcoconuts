@@ -9,8 +9,8 @@ budget, so migrations are caught long after a show leaves the charts.
 
 Cost control: feeds that charted or trended *this run* are free (their host was
 already resolved upstream; we just read it back from the leaderboard/trending
-JSON). Beyond those, we re-fetch the stalest feeds within a wall-clock budget
-(DEADLINE_SECONDS), oldest first, so per-run cost stays bounded by time as the
+JSON). Beyond those, we interleave due placement checks and the stalest feeds within a wall-clock budget
+(DEADLINE_SECONDS), so per-run cost stays bounded by time as the
 corpus grows; only the full-cycle length stretches. Watchlist feeds are always
 checked, before the deadline can bite.
 
@@ -45,9 +45,10 @@ import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from hosts import UNMATCHED
+from research import CONFIRMATION_WINDOW_DAYS, normalize_feed
 from scrape import LEADERBOARD_PATH, ROOT, fetch_show_feed, log
 
 TRACKED_PATH = ROOT / "data" / "tracked_feeds.json"
@@ -65,7 +66,7 @@ SPOTIFY_LEADERBOARD_PATH = ROOT / "data" / "spotify_leaderboard.json"
 TRENDING_PATH = ROOT / "data" / "trending.json"
 
 # The re-check is time-boxed, not count-boxed: it works watchlist-first, then
-# stalest-first, until DEADLINE_SECONDS elapses, then stops cleanly and writes
+# eligible pending checks alongside oldest-first routine checks until the deadline, and writes
 # what it got. This self-corrects -- if the corpus doubles, each run still
 # fits the deadline and stalest-first ordering guarantees everything keeps
 # rotating through, just over more runs; no budget to retune, no timeout to
@@ -276,6 +277,56 @@ def load_seed_feeds():
     return out
 
 
+def pending_rechecks(rows, state, scan_date, already_scheduled):
+    """Choose one tracked feed per placement eligible for a second dated check."""
+    cutoff = (date.fromisoformat(scan_date) - timedelta(days=CONFIRMATION_WINDOW_DAYS)).isoformat()
+    aliases = {}
+    scheduled = {normalize_feed(url) for url in already_scheduled}
+    for url, feed in state.items():
+        key = normalize_feed(url)
+        aliases.setdefault(key, url)
+        if feed.get("last_checked") == scan_date:
+            scheduled.add(key)
+
+    due = {}
+    for row in rows:
+        if row.get("status") != "pending":
+            continue
+        candidate = row.get("candidate") or {}
+        dates = candidate.get("dates") or []
+        if len(dates) != 1 or not cutoff <= dates[0] < scan_date:
+            continue
+        evidence = candidate.get("evidence_by_date", {}).get(dates[0], [])
+        feeds = [normalize_feed(o.get("feed_url")) for o in evidence if o.get("success")]
+        if any(key in scheduled for key in feeds):
+            continue
+        url = next((aliases[key] for key in feeds if key and key in aliases), None)
+        if url:
+            due[url] = dates[0]
+            scheduled.update(feeds)
+    return due
+
+
+def order_rechecks(state, watch_urls, fresh, pending, scan_date):
+    watch = [url for url in state if url in watch_urls and url not in fresh]
+    due = pending_rechecks(pending, state, scan_date, watch_urls | fresh) if pending else {}
+    priority = sorted(due, key=lambda url: (due[url], url))
+    routine = sorted((url for url in state if url not in watch_urls and url not in fresh
+                      and url not in due), key=lambda url: state[url].get("last_checked") or "")
+    # After the watchlist, reserve one in four slots for expiring confirmations.
+    # Spare capacity in either lane immediately goes to the other.
+    ordered = list(watch)
+    i = j = 0
+    while i < len(priority) and j < len(routine):
+        ordered.append(priority[i])
+        ordered.extend(routine[j:j + 3])
+        i += 1
+        j += 3
+    ordered.extend(priority[i:])
+    ordered.extend(routine[j:])
+    return ordered[:HARD_CAP], len(watch), len(priority)
+
+
 def main() -> int:
     scan_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     state = _load_json(TRACKED_PATH) or {}
@@ -327,16 +378,13 @@ def main() -> int:
     if seeds:
         log(f"cumulative: {len(seeds)} seed feeds ({seeded_new} new to the corpus)")
 
-    # 3. Order the re-check candidates: watchlist first (never deferred by the
-    #    deadline), then the stalest others. Feeds seen free this run are skipped.
+    # Use the preceding research generation. New placements will first become
+    # eligible on a later UTC date; the research stage alone confirms them.
     fresh = {u for u, row in obs.items()
              if row[5].get('host_evidence', {}).get('success')
              and row[5]['host_evidence'].get('checked_at', '')[:10] == scan_date}
-    candidates = [u for u in state if u not in fresh]
-    must = [u for u in candidates if u in watch_urls]
-    rest = [u for u in candidates if u not in watch_urls]
-    rest.sort(key=lambda u: state[u].get("last_checked") or "")  # oldest first
-    ordered = (must + rest)[:HARD_CAP]
+    pending = (_load_json(MOVES_PATH) or {}).get("pending", [])
+    ordered, watch_count, due_count = order_rechecks(state, watch_urls, fresh, pending, scan_date)
 
     # SEED_ONLY: write the seeded corpus now and skip the (slow) re-checks. Used
     # to fold a big batch of new seed feeds in immediately; the scheduled runs
@@ -345,16 +393,15 @@ def main() -> int:
         log(f"cumulative: SEED_ONLY set, skipping {len(ordered)} re-checks")
     else:
         log(f"cumulative: re-checking up to {len(ordered)} feeds "
-            f"({len(must)} watchlist always-first, then stalest) "
-            f"of {len(candidates)} off-run candidates, {WORKERS} at a time, "
+            f"({watch_count} watchlist first, {due_count} eligible pending), "
+            f"{WORKERS} at a time, "
             f"deadline {DEADLINE_SECONDS // 60} min")
         # 4. Re-fetch in waves until the deadline. Each wave is fetched
         #    concurrently (pure I/O wait; one slow/hung host no longer stalls
         #    the queue). State mutation (apply_observation) happens back here in
         #    the main thread as results land, so `state` needs no lock. The
         #    watchlist sits at the front of `ordered`, so it's always covered
-        #    before the clock can run out. Stalest-first means whatever a run
-        #    can't reach is simply the freshest, and it comes around next run.
+        #    before the clock can run out. Routine feeds remain oldest-first.
         start = time.monotonic()
         done = 0
         stopped_early = False
@@ -375,13 +422,12 @@ def main() -> int:
                 log(f"cumulative: re-checked {done}/{len(ordered)} ({elapsed / 60:.1f} min)")
                 # Only the deadline can stop us mid-corpus, and only after the
                 # watchlist wave(s) are already done (watchlist < WAVE_SIZE).
-                if elapsed >= DEADLINE_SECONDS and done >= len(must):
+                if elapsed >= DEADLINE_SECONDS and done >= watch_count:
                     stopped_early = wave_start + WAVE_SIZE < len(ordered)
                     break
         if stopped_early:
             log(f"cumulative: hit {DEADLINE_SECONDS // 60}-min deadline at "
-                f"{done}/{len(ordered)}; remaining {len(ordered) - done} are the "
-                f"freshest and roll to the next run")
+                f"{done}/{len(ordered)}; remaining {len(ordered) - done} roll to the next run")
 
     moved_today = [u for u, s in state.items() if s.get("moved_on") == scan_date]
     log(f"cumulative: {len(moved_today)} host changes detected this run")
