@@ -16,6 +16,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 UNKNOWN = {None, '', 'Unknown', 'Other/Self-Hosted', 'Unresolved (Spotify-only)', 'Conflicting observations'}
+CONFIRMATION_WINDOW_DAYS = 7
 FIELDS = ('title', 'artwork', 'owner_name', 'owner_email', 'itunes_author',
           'publisher', 'website', 'description', 'cadence', 'episode_count',
           'last_published', 'schedule', 'rss_video', 'apple_video')
@@ -281,7 +282,7 @@ def build_registry(records, previous, legacy_moves, today):
 
 
 def advance_host(r, today):
-    cutoff = (date.fromisoformat(today) - timedelta(days=7)).isoformat()
+    cutoff = (date.fromisoformat(today) - timedelta(days=CONFIRMATION_WINDOW_DAYS)).isoformat()
     recent = [o for o in r.get('observations', []) if cutoff <= o.get('checked_at', '')[:10] <= today]
     usable = [o for o in recent if o.get('success') and o.get('host') not in UNKNOWN]
     conflicting = any(o.get('conflict') for o in recent)
