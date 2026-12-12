@@ -3285,7 +3285,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/DEARMEDIALLC7892434789",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-12",
@@ -9743,7 +9743,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": true,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/thisishistory",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-12",
@@ -32430,7 +32430,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/3zccIrtH",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-12",
