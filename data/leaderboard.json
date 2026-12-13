@@ -21274,7 +21274,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/fringenetwork",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-13",
@@ -73428,7 +73428,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/jaytechmusic/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-13",
@@ -82747,7 +82747,7 @@
           "last_published": "2026-12-12",
           "schedule": null,
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://media.rss.com/money-gone-wild/feed.xml",
           "podcast_guid": "e1ea2f9f-01a8-544e-b320-2ab449dec303",
           "metadata_observed_on": "2026-12-13",
