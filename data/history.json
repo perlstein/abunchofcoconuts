@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "first_entry": "2026-06-13",
-  "last_entry": "2026-12-12",
+  "last_entry": "2026-12-13",
   "entries": [
     {
       "date": "2026-06-13",
@@ -31500,6 +31500,318 @@
           "count": 1,
           "share": 0.1,
           "rank": 50
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "total_shows": 1703,
+      "platforms": [
+        {
+          "name": "Megaphone",
+          "count": 456,
+          "share": 26.8,
+          "rank": 1
+        },
+        {
+          "name": "Simplecast",
+          "count": 216,
+          "share": 12.7,
+          "rank": 2
+        },
+        {
+          "name": "Omny / Triton",
+          "count": 146,
+          "share": 8.6,
+          "rank": 3
+        },
+        {
+          "name": "Art19",
+          "count": 132,
+          "share": 7.8,
+          "rank": 4
+        },
+        {
+          "name": "Libsyn",
+          "count": 112,
+          "share": 6.6,
+          "rank": 5
+        },
+        {
+          "name": "Acast",
+          "count": 97,
+          "share": 5.7,
+          "rank": 6
+        },
+        {
+          "name": "Audioboom",
+          "count": 49,
+          "share": 2.9,
+          "rank": 7
+        },
+        {
+          "name": "Other/Self-Hosted",
+          "count": 48,
+          "share": 2.8,
+          "rank": 8
+        },
+        {
+          "name": "AmperWave (Audacy)",
+          "count": 45,
+          "share": 2.6,
+          "rank": 9
+        },
+        {
+          "name": "Conflicting observations",
+          "count": 39,
+          "share": 2.3,
+          "rank": 10
+        },
+        {
+          "name": "Spreaker",
+          "count": 36,
+          "share": 2.1,
+          "rank": 11
+        },
+        {
+          "name": "Spotify/Anchor",
+          "count": 35,
+          "share": 2.1,
+          "rank": 12
+        },
+        {
+          "name": "Buzzsprout",
+          "count": 31,
+          "share": 1.8,
+          "rank": 13
+        },
+        {
+          "name": "Podbean",
+          "count": 31,
+          "share": 1.8,
+          "rank": 14
+        },
+        {
+          "name": "Unknown",
+          "count": 26,
+          "share": 1.5,
+          "rank": 15
+        },
+        {
+          "name": "PRX",
+          "count": 21,
+          "share": 1.2,
+          "rank": 16
+        },
+        {
+          "name": "Blubrry",
+          "count": 19,
+          "share": 1.1,
+          "rank": 17
+        },
+        {
+          "name": "Transistor",
+          "count": 18,
+          "share": 1.1,
+          "rank": 18
+        },
+        {
+          "name": "RedCircle",
+          "count": 17,
+          "share": 1.0,
+          "rank": 19
+        },
+        {
+          "name": "BBC",
+          "count": 15,
+          "share": 0.9,
+          "rank": 20
+        },
+        {
+          "name": "Barstool Sports",
+          "count": 14,
+          "share": 0.8,
+          "rank": 21
+        },
+        {
+          "name": "Captivate",
+          "count": 12,
+          "share": 0.7,
+          "rank": 22
+        },
+        {
+          "name": "Flightcast",
+          "count": 9,
+          "share": 0.5,
+          "rank": 23
+        },
+        {
+          "name": "SoundCloud",
+          "count": 9,
+          "share": 0.5,
+          "rank": 24
+        },
+        {
+          "name": "American Public Media",
+          "count": 8,
+          "share": 0.5,
+          "rank": 25
+        },
+        {
+          "name": "Fireside",
+          "count": 8,
+          "share": 0.5,
+          "rank": 26
+        },
+        {
+          "name": "Substack",
+          "count": 7,
+          "share": 0.4,
+          "rank": 27
+        },
+        {
+          "name": "RSS.com",
+          "count": 6,
+          "share": 0.4,
+          "rank": 28
+        },
+        {
+          "name": "TWiT",
+          "count": 5,
+          "share": 0.3,
+          "rank": 29
+        },
+        {
+          "name": "Castos",
+          "count": 4,
+          "share": 0.2,
+          "rank": 30
+        },
+        {
+          "name": "SoundStack",
+          "count": 4,
+          "share": 0.2,
+          "rank": 31
+        },
+        {
+          "name": "This Is Distorted",
+          "count": 4,
+          "share": 0.2,
+          "rank": 32
+        },
+        {
+          "name": "Fountain",
+          "count": 3,
+          "share": 0.2,
+          "rank": 33
+        },
+        {
+          "name": "PodToo",
+          "count": 3,
+          "share": 0.2,
+          "rank": 34
+        },
+        {
+          "name": "Ximalaya",
+          "count": 2,
+          "share": 0.1,
+          "rank": 35
+        },
+        {
+          "name": "Beamly",
+          "count": 1,
+          "share": 0.1,
+          "rank": 36
+        },
+        {
+          "name": "Castbox",
+          "count": 1,
+          "share": 0.1,
+          "rank": 37
+        },
+        {
+          "name": "CoHost",
+          "count": 1,
+          "share": 0.1,
+          "rank": 38
+        },
+        {
+          "name": "FuturiMedia",
+          "count": 1,
+          "share": 0.1,
+          "rank": 39
+        },
+        {
+          "name": "HearThis",
+          "count": 1,
+          "share": 0.1,
+          "rank": 40
+        },
+        {
+          "name": "Kajabi",
+          "count": 1,
+          "share": 0.1,
+          "rank": 41
+        },
+        {
+          "name": "Pinecast",
+          "count": 1,
+          "share": 0.1,
+          "rank": 42
+        },
+        {
+          "name": "Podcast.co",
+          "count": 1,
+          "share": 0.1,
+          "rank": 43
+        },
+        {
+          "name": "Podcastle",
+          "count": 1,
+          "share": 0.1,
+          "rank": 44
+        },
+        {
+          "name": "Podetize",
+          "count": 1,
+          "share": 0.1,
+          "rank": 45
+        },
+        {
+          "name": "Riverside",
+          "count": 1,
+          "share": 0.1,
+          "rank": 46
+        },
+        {
+          "name": "SVMAudio",
+          "count": 1,
+          "share": 0.1,
+          "rank": 47
+        },
+        {
+          "name": "StreamGuys",
+          "count": 1,
+          "share": 0.1,
+          "rank": 48
+        },
+        {
+          "name": "Subsplash",
+          "count": 1,
+          "share": 0.1,
+          "rank": 49
+        },
+        {
+          "name": "Thmanyah",
+          "count": 1,
+          "share": 0.1,
+          "rank": 50
+        },
+        {
+          "name": "iHeart / Triton",
+          "count": 1,
+          "share": 0.1,
+          "rank": 51
         }
       ]
     }
