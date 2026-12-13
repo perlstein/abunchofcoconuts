@@ -57201,7 +57201,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-13",
@@ -68913,7 +68913,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/killjamesbondpod/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-13",
@@ -76066,7 +76066,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.blubrry.com/feeds/1469494.xml",
           "podcast_guid": "7d7d452d-c238-5a7a-a6d6-da55f220ab7e",
           "metadata_observed_on": "2026-12-13",
