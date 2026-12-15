@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "shows": [
     {
       "itunes_id": "597919007",
@@ -8,7 +8,7 @@
       "feed_url": "https://rss.pdrl.fm/5e32e9/feeds.megaphone.fm/theyoungturks",
       "host": "Megaphone",
       "episode_count": 3076,
-      "last_published": "2026-12-13",
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -18,7 +18,7 @@
       "feed_url": "https://feeds.acast.com/public/shows/67587e77c705e441797aff96",
       "host": "Acast",
       "episode_count": 2175,
-      "last_published": "2026-12-13",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -28,7 +28,7 @@
       "feed_url": "https://feeds.acast.com/public/shows/6818c192eb737caf8cadd833",
       "host": "Acast",
       "episode_count": 2001,
-      "last_published": "2026-12-12",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -38,7 +38,7 @@
       "feed_url": "https://feeds.simplecast.com/wX3kDX_W",
       "host": "Simplecast",
       "episode_count": 2001,
-      "last_published": "2026-12-14",
+      "last_published": "2026-12-15",
       "on_chart": true
     },
     {
@@ -48,7 +48,7 @@
       "feed_url": "https://feeds.megaphone.fm/ARML8165884693",
       "host": "Megaphone",
       "episode_count": 2000,
-      "last_published": "2026-12-12",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -58,7 +58,27 @@
       "feed_url": "https://feeds.megaphone.fm/RM6151564048",
       "host": "Megaphone",
       "episode_count": 2000,
-      "last_published": "2026-12-12",
+      "last_published": "2026-12-14",
+      "on_chart": true
+    },
+    {
+      "itunes_id": "965293227",
+      "title": "The Dan Bongino Show",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/c5/91/5bc59191-e0fe-ea3d-2ea9-e93d764f0996/mza_17020828405094667327.jpg/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/WWO3519750118",
+      "host": "Megaphone",
+      "episode_count": 2000,
+      "last_published": "2026-12-14",
+      "on_chart": true
+    },
+    {
+      "itunes_id": "1640331646",
+      "title": "Iowa Everywhere",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/6b/15/096b153d-4718-2ec0-547d-28b4e1531be4/mza_12703442939709128276.jpeg/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/iowaeverywhere",
+      "host": "Megaphone",
+      "episode_count": 2000,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -88,7 +108,7 @@
       "feed_url": "https://www.omnycontent.com/d/playlist/006cbbeb-1b7a-4729-b380-b3df0127e8db/8e6865a3-daf5-49de-ab9f-b3df013312cd/bc6b5015-6def-4f8d-aee5-b3df013312d5/podcast.rss",
       "host": "Omny / Triton",
       "episode_count": 2000,
-      "last_published": "2026-12-12",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -108,7 +128,7 @@
       "feed_url": "https://feeds.acast.com/public/shows/8af0c347-5e6e-48e2-8fae-3f4e765c84ab",
       "host": "Acast",
       "episode_count": 2000,
-      "last_published": "2026-12-11",
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -118,27 +138,17 @@
       "feed_url": "https://feeds.acast.com/public/shows/69874998-717b-4db3-9857-c07cf9597f55",
       "host": "Acast",
       "episode_count": 2000,
-      "last_published": "2026-12-12",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1433583146",
       "title": "WhatCulture Gaming",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/de/63/2b/de632b9b-e002-87e7-a75c-5c816d0b7152/mza_6920716791128904764.png/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/de/63/2b/de632b9b-e002-87e7-a75c-5c816d0b7152/mza_6920716791128904764.png/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/c78baeb1-14c1-497c-bbfb-350cecd87107",
       "host": "Acast",
       "episode_count": 1999,
       "last_published": "2026-12-14",
-      "on_chart": false
-    },
-    {
-      "itunes_id": "1640331646",
-      "title": "Iowa Everywhere",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/6b/15/096b153d-4718-2ec0-547d-28b4e1531be4/mza_12703442939709128276.jpeg/170x170bb.png",
-      "feed_url": "https://feeds.megaphone.fm/iowaeverywhere",
-      "host": "Megaphone",
-      "episode_count": 1999,
-      "last_published": "2026-12-13",
       "on_chart": true
     },
     {
@@ -152,14 +162,24 @@
       "on_chart": true
     },
     {
+      "itunes_id": "1503517959",
+      "title": "Timcast IRL",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/27/38/c72738ee-43f2-d816-1c44-99161bed0bdc/mza_17410452897616772447.jpg/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/IDNNW8152629565",
+      "host": "Megaphone",
+      "episode_count": 1782,
+      "last_published": "2026-12-12",
+      "on_chart": true
+    },
+    {
       "itunes_id": "1352730623",
       "title": "3 and Out with John Middlekauff",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/23/ef/2b23ef00-1779-6b05-3b29-a9656554e1cb/mza_1739951348197116758.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/23/ef/2b23ef00-1779-6b05-3b29-a9656554e1cb/mza_1739951348197116758.jpg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/35c1e7/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/44c6e42b-f663-4492-888d-ae330034680f/40b7ab93-19e3-455f-8fd2-ae3300346819/podcast.rss",
       "host": "Omny / Triton",
-      "episode_count": 1701,
+      "episode_count": 1702,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1569103657",
@@ -177,8 +197,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d1/ba/84/d1ba84c6-ee07-40b7-9479-32da0b4dcab0/mza_3543043232373289137.jpeg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/6114541c545d640012cfb625",
       "host": "Acast",
-      "episode_count": 1424,
-      "last_published": "2026-12-10",
+      "episode_count": 1425,
+      "last_published": "2026-12-11",
       "on_chart": true
     },
     {
@@ -187,8 +207,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/DEARMEDIALLC7892434789",
       "host": "Megaphone",
-      "episode_count": 1404,
-      "last_published": "2026-12-11",
+      "episode_count": 1405,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -197,19 +217,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/3a/ab/d73aab71-4aba-399f-43d2-e0351b6f8661/mza_14583232528022861104.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/amithegenius",
       "host": "Megaphone",
-      "episode_count": 1383,
-      "last_published": "2026-12-13",
+      "episode_count": 1384,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1267958765",
       "title": "The Totally Football Show with James Richardson",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/0e/e4/1e0ee4fc-fb75-1591-e0e1-13ee2d0c2565/mza_5247925660383712595.jpeg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/0e/e4/1e0ee4fc-fb75-1591-e0e1-13ee2d0c2565/mza_5247925660383712595.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6818cd43eb146d8e35d312c7",
       "host": "Acast",
-      "episode_count": 1379,
-      "last_published": "2026-12-09",
-      "on_chart": true
+      "episode_count": 1381,
+      "last_published": "2026-12-15",
+      "on_chart": false
     },
     {
       "itunes_id": "1499409058",
@@ -217,29 +237,29 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/7d/89/b1/7d89b1bf-d4dc-c8aa-894c-d2bc002c42be/mza_5764066019463168929.png/170x170bb.png",
       "feed_url": "https://feeds.flightcast.com/p83fuj0y0u58o82l41xei7zo.xml",
       "host": "Flightcast",
-      "episode_count": 1378,
-      "last_published": "2026-12-09",
+      "episode_count": 1379,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1551365571",
       "title": "The Colin Cowherd Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/86/07/ce86078c-1b0a-8d0c-2770-e7cbd53d5449/mza_9725225510145078810.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/86/07/ce86078c-1b0a-8d0c-2770-e7cbd53d5449/mza_9725225510145078810.jpg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/3d28ed/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/4013d28e-5f67-4885-bff1-ae3300346830/e829cf60-fc06-4d61-8691-ae330034683e/podcast.rss",
       "host": "Omny / Triton",
-      "episode_count": 1370,
+      "episode_count": 1372,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1250180134",
       "title": "It's Been a Minute",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/a9/30/22a930c4-2f02-4e28-a12d-e435bb808208/mza_2718497740737569037.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/a9/30/22a930c4-2f02-4e28-a12d-e435bb808208/mza_2718497740737569037.jpg/170x170bb.png",
       "feed_url": "https://feeds.npr.org/510317/podcast.xml",
-      "host": "Other/Self-Hosted",
-      "episode_count": 1298,
-      "last_published": "2026-12-14",
-      "on_chart": false
+      "host": "Simplecast",
+      "episode_count": 1299,
+      "last_published": "2026-12-15",
+      "on_chart": true
     },
     {
       "itunes_id": "1342674932",
@@ -254,22 +274,22 @@
     {
       "itunes_id": "1665219519",
       "title": "Reuters World News",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/37/79/ed/3779ed28-900c-fe28-3fd4-177873c3bba4/mza_6421898793909046859.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/37/79/ed/3779ed28-900c-fe28-3fd4-177873c3bba4/mza_6421898793909046859.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/reutersworldnews",
       "host": "Megaphone",
-      "episode_count": 1260,
-      "last_published": "2026-12-12",
-      "on_chart": false
+      "episode_count": 1261,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1487513861",
       "title": "Get Sleepy: stories for sleep",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4f/5d/b8/4f5db8d3-7b3a-802b-2b10-5a8cba59d1b4/mza_13008682936190412682.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4f/5d/b8/4f5db8d3-7b3a-802b-2b10-5a8cba59d1b4/mza_13008682936190412682.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/SGP8517078272",
       "host": "Megaphone",
       "episode_count": 1253,
       "last_published": "2026-12-17",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "880837011",
@@ -287,7 +307,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/f7/dc/e8f7dc6d-ba02-d839-8cf3-119f07786f76/mza_1421743491560310916.jpeg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/66b409fbec20c36e8e2e4115",
       "host": "Acast",
-      "episode_count": 1212,
+      "episode_count": 1213,
       "last_published": "2026-12-13",
       "on_chart": true
     },
@@ -304,12 +324,12 @@
     {
       "itunes_id": "901453417",
       "title": "Everyday Driver Car Debate",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/72/61/9272612c-36ca-3749-3b89-a1772c1dbbc8/mza_11504778282406568457.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/72/61/9272612c-36ca-3749-3b89-a1772c1dbbc8/mza_11504778282406568457.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/EDLLC3514359520",
       "host": "Megaphone",
-      "episode_count": 1185,
-      "last_published": "2026-12-01",
-      "on_chart": true
+      "episode_count": 1186,
+      "last_published": "2026-12-15",
+      "on_chart": false
     },
     {
       "itunes_id": "1347973549",
@@ -337,8 +357,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/ab/5d/80ab5d28-8082-7d61-6de1-a6e1c4b9c840/mza_734485199881216612.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6818a1a4eb737caf8ca41879",
       "host": "Acast",
-      "episode_count": 1164,
-      "last_published": "2026-12-09",
+      "episode_count": 1165,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -347,7 +367,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/55/ba/6955ba9b-bb18-f834-88ff-23f074ab44ff/mza_102414667069556676.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/SHHWD4599743349",
       "host": "Megaphone",
-      "episode_count": 1160,
+      "episode_count": 1161,
       "last_published": "2026-12-13",
       "on_chart": true
     },
@@ -367,19 +387,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/30/6f/f4306f01-41e5-c967-63de-7188e5c75b98/mza_1579230090502238592.jpeg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/02d1c6/rss.art19.com/tom-bilyeus-impact-theory",
       "host": "Art19",
-      "episode_count": 1100,
-      "last_published": "2026-12-11",
+      "episode_count": 1101,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1292381204",
       "title": "TFTC: A Bitcoin Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/29/84/2a/29842aec-ab2f-f4ea-720c-0a182b896001/mza_16883325139704201560.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/29/84/2a/29842aec-ab2f-f4ea-720c-0a182b896001/mza_16883325139704201560.jpg/170x170bb.png",
       "feed_url": "https://feeds.fountain.fm/ZwwaDULvAj0yZvJ5kdB9",
       "host": "Fountain",
-      "episode_count": 1080,
-      "last_published": "2026-12-08",
-      "on_chart": false
+      "episode_count": 1081,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1093028505",
@@ -407,8 +427,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/34/0f/4c/340f4c53-dc9b-9971-a94f-54c25a5d339a/mza_3848511723335763740.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/RM6294791149",
       "host": "Megaphone",
-      "episode_count": 1002,
-      "last_published": "2026-12-11",
+      "episode_count": 1003,
+      "last_published": "2026-12-12",
       "on_chart": true
     },
     {
@@ -417,8 +437,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/4c/fb/f24cfb24-c283-b202-81bf-52812b5e951f/mza_1545762400164021087.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/drnosleep",
       "host": "Megaphone",
-      "episode_count": 989,
-      "last_published": "2026-12-11",
+      "episode_count": 990,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -427,8 +447,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/5a/73/545a731f-bfee-ed3d-86e6-66eb94a53b1a/mza_15504294560385350366.jpg/600x600bb.jpg",
       "feed_url": "https://www.omnycontent.com/d/playlist/006cbbeb-1b7a-4729-b380-b3df0127e8db/02686249-75b3-40ce-b58f-b3df0134b685/89df2a40-d377-4495-87df-b3df0134b68b/podcast.rss",
       "host": "Omny / Triton",
-      "episode_count": 989,
-      "last_published": "2026-12-11",
+      "episode_count": 990,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -444,12 +464,12 @@
     {
       "itunes_id": "1199768588",
       "title": "Sexy Unique Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/67/30/c96730d7-143c-ea58-eac0-aa889aa692d8/mza_6290860871025945634.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/67/30/c96730d7-143c-ea58-eac0-aa889aa692d8/mza_6290860871025945634.jpeg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/560c99/feeds.acast.com/public/shows/68228256ca727346524e4a62",
       "host": "Acast",
-      "episode_count": 965,
-      "last_published": "2026-12-10",
-      "on_chart": false
+      "episode_count": 966,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "563933198",
@@ -467,29 +487,29 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/c5/2e/0cc52e90-5f19-7f19-098e-1d5526fd1a7e/mza_5544002770764984942.jpg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/bddf6c/feeds.megaphone.fm/RNMG7301081241",
       "host": "Megaphone",
-      "episode_count": 955,
-      "last_published": "2026-12-07",
+      "episode_count": 956,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1448532887",
       "title": "The Dog Walk",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/6b/fb/4c6bfbea-c171-ca09-75f3-31e2c01172de/mza_14228368429570688895.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/6b/fb/4c6bfbea-c171-ca09-75f3-31e2c01172de/mza_14228368429570688895.jpg/600x600bb.jpg",
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/chicago-dog-walk",
       "host": "Barstool Sports",
       "episode_count": 941,
       "last_published": "2026-12-09",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1448604292",
       "title": "Shout It Out Loudcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/44/d9/2d44d970-2b2a-c47c-a24f-224baf5374dd/mza_10818239564046676298.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/44/d9/2d44d970-2b2a-c47c-a24f-224baf5374dd/mza_10818239564046676298.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/shoutitoutloudcast",
       "host": "Megaphone",
-      "episode_count": 936,
-      "last_published": "2026-12-13",
-      "on_chart": true
+      "episode_count": 937,
+      "last_published": "2026-12-14",
+      "on_chart": false
     },
     {
       "itunes_id": "1530051787",
@@ -498,7 +518,7 @@
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/the-yak",
       "host": "Barstool Sports",
       "episode_count": 911,
-      "last_published": "2026-12-10",
+      "last_published": "2026-12-11",
       "on_chart": true
     },
     {
@@ -508,18 +528,18 @@
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/chicks-in-the-office?",
       "host": "Barstool Sports",
       "episode_count": 910,
-      "last_published": "2026-12-07",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "260843816",
       "title": "Wild at Heart",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/1f/4c/f51f4cde-4202-56cf-9c1c-76415b1f6ee7/mza_6172422086026649551.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/1f/4c/f51f4cde-4202-56cf-9c1c-76415b1f6ee7/mza_6172422086026649551.jpg/170x170bb.png",
       "feed_url": "https://feeds.transistor.fm/wildatheart",
       "host": "Transistor",
       "episode_count": 906,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1089973241",
@@ -534,12 +554,12 @@
     {
       "itunes_id": "1501880187",
       "title": "Video Gamers Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/06/7d/07/067d075d-2895-d8a7-35ac-9bd5af919e58/mza_7578451789894723476.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/06/7d/07/067d075d-2895-d8a7-35ac-9bd5af919e58/mza_7578451789894723476.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/AMGAC9705074721",
       "host": "Megaphone",
       "episode_count": 886,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "76699727",
@@ -549,6 +569,16 @@
       "host": "Megaphone",
       "episode_count": 886,
       "last_published": "2026-12-09",
+      "on_chart": false
+    },
+    {
+      "itunes_id": "1392545186",
+      "title": "The Remnant Radio's Podcast",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/c0/27/8fc027d0-f011-9d70-1ae6-7c337de405f8/mza_17332873035510217195.jpg/600x600bb.jpg",
+      "feed_url": "https://rss.buzzsprout.com/181805.rss",
+      "host": "Buzzsprout",
+      "episode_count": 870,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -562,42 +592,22 @@
       "on_chart": false
     },
     {
-      "itunes_id": "1392545186",
-      "title": "The Remnant Radio's Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e6/31/0b/e6310bb4-07b4-c293-81ad-01c034818744/mza_6527179050821537701.jpg/600x600bb.jpg",
-      "feed_url": "https://rss.buzzsprout.com/181805.rss",
-      "host": "Buzzsprout",
-      "episode_count": 869,
-      "last_published": "2026-12-11",
-      "on_chart": false
-    },
-    {
       "itunes_id": "1117556964",
       "title": "Ramsey Everyday Millionaires",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/f0/89/2e/f0892e7d-b129-af73-6f31-bf4e8fbc1453/mza_10836842397506411247.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/RM3649708894",
       "host": "Megaphone",
-      "episode_count": 858,
-      "last_published": "2026-12-06",
+      "episode_count": 859,
+      "last_published": "2026-12-09",
       "on_chart": true
     },
     {
       "itunes_id": "503482646",
       "title": "Your Mom's House with Christina P. and Tom Segura",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/53/68/075368af-566e-c1d0-72ca-e17295475edd/mza_10702862278529769616.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/53/68/075368af-566e-c1d0-72ca-e17295475edd/mza_10702862278529769616.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/YMH5847489315",
       "host": "Megaphone",
       "episode_count": 857,
-      "last_published": "2026-12-09",
-      "on_chart": true
-    },
-    {
-      "itunes_id": "1310192007",
-      "title": "Animal Spirits Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/0f/f8/0d0ff8af-07f1-253c-f851-4e0f2099d40a/mza_11121670771833164238.jpg/600x600bb.jpg",
-      "feed_url": "https://feeds.megaphone.fm/TCP6464651487",
-      "host": "Megaphone",
-      "episode_count": 842,
       "last_published": "2026-12-09",
       "on_chart": false
     },
@@ -607,8 +617,18 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/20/a3/2d20a3bb-b385-4ea7-4356-4aab244fd7aa/mza_622772307170205954.jpg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/15126f/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/77a6df17-4a8a-4929-ac1b-b088010683dd/e3575515-668a-4eb8-8c52-b0880106843a/podcast.rss",
       "host": "Omny / Triton",
-      "episode_count": 841,
-      "last_published": "2026-12-12",
+      "episode_count": 844,
+      "last_published": "2026-12-14",
+      "on_chart": true
+    },
+    {
+      "itunes_id": "1310192007",
+      "title": "Animal Spirits Podcast",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/0f/f8/0d0ff8af-07f1-253c-f851-4e0f2099d40a/mza_11121670771833164238.jpg/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/TCP6464651487",
+      "host": "Megaphone",
+      "episode_count": 843,
+      "last_published": "2026-12-09",
       "on_chart": true
     },
     {
@@ -617,8 +637,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/3d/fd/263dfd24-068d-4217-dba6-b573034d833c/mza_1447147298849269862.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2427156.rss",
       "host": "Buzzsprout",
-      "episode_count": 825,
-      "last_published": "2026-12-10",
+      "episode_count": 826,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -627,18 +647,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/c1/bd/80c1bd2c-eac4-bdb6-f8cb-ac980b4ad473/mza_16051863235006465622.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/yap",
       "host": "Megaphone",
-      "episode_count": 823,
-      "last_published": "2026-12-09",
-      "on_chart": true
-    },
-    {
-      "itunes_id": "1707068435",
-      "title": "Mostly Sports With Mark Titus and Brandon Walker",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/59/c7/5d59c74d-853a-6e53-243f-6dee88f12aa4/mza_18425310303004280511.jpg/170x170bb.png",
-      "feed_url": "https://mcsorleys.barstoolsports.com/podcasts/prPvJHG2VIlkl2YQGY4SAwgx/feed.xml",
-      "host": "Barstool Sports",
-      "episode_count": 792,
-      "last_published": "2026-12-10",
+      "episode_count": 824,
+      "last_published": "2026-12-11",
       "on_chart": true
     },
     {
@@ -647,29 +657,39 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/6f/83/da6f83ce-5d6e-e4e6-42e8-906e085d2431/mza_7970262893223688744.jpg/170x170bb.png",
       "feed_url": "https://feeds.transistor.fm/technology-brother",
       "host": "Transistor",
-      "episode_count": 791,
+      "episode_count": 793,
+      "last_published": "2026-12-14",
+      "on_chart": true
+    },
+    {
+      "itunes_id": "1707068435",
+      "title": "Mostly Sports With Mark Titus and Brandon Walker",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/59/c7/5d59c74d-853a-6e53-243f-6dee88f12aa4/mza_18425310303004280511.jpg/170x170bb.png",
+      "feed_url": "https://mcsorleys.barstoolsports.com/podcasts/prPvJHG2VIlkl2YQGY4SAwgx/feed.xml",
+      "host": "Barstool Sports",
+      "episode_count": 793,
       "last_published": "2026-12-11",
       "on_chart": true
     },
     {
       "itunes_id": "1509884894",
       "title": "The Oklahoma Breakdown with Ikard and Lehman",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d6/6a/44/d66a446d-cfdf-489c-ab3c-f7578b996878/mza_14946399919998708600.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d6/6a/44/d66a446d-cfdf-489c-ab3c-f7578b996878/mza_14946399919998708600.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/IKPN4136479588",
       "host": "Megaphone",
       "episode_count": 769,
       "last_published": "2026-12-10",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "435836905",
       "title": "EntreLeadership",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/fa/89/e0fa8915-2834-4906-7010-b916acbd45c5/mza_13743254506826309571.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/fa/89/e0fa8915-2834-4906-7010-b916acbd45c5/mza_13743254506826309571.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/RM6855404952",
       "host": "Megaphone",
       "episode_count": 765,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1526697745",
@@ -677,7 +697,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/pbdpodcast",
       "host": "Megaphone",
-      "episode_count": 737,
+      "episode_count": 738,
       "last_published": "2026-12-10",
       "on_chart": true
     },
@@ -687,8 +707,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a5/74/d7/a574d77a-d195-db89-ef54-1e646f5865f4/mza_16463278511390909746.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/617c0d208afe370012ddf145",
       "host": "Acast",
-      "episode_count": 734,
-      "last_published": "2026-12-13",
+      "episode_count": 735,
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -704,22 +724,22 @@
     {
       "itunes_id": "1709071922",
       "title": "Hello, Puzzlers! with A.J. Jacobs",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/d6/e9/b4d6e920-2760-bc18-db40-e825385e04f6/mza_1681624259175412099.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/d6/e9/b4d6e920-2760-bc18-db40-e825385e04f6/mza_1681624259175412099.jpeg/170x170bb.png",
       "feed_url": "https://rss.art19.com/hello-puzzlers",
       "host": "Art19",
       "episode_count": 729,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1227699368",
       "title": "Tifo Football Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/80/4f/7b804f3b-e7c2-2f88-25c9-d18d85343610/mza_812861655884582315.jpeg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/80/4f/7b804f3b-e7c2-2f88-25c9-d18d85343610/mza_812861655884582315.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c",
       "host": "Acast",
-      "episode_count": 722,
+      "episode_count": 723,
       "last_published": "2026-12-12",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1210156055",
@@ -727,19 +747,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/be/2b/1dbe2b04-d95b-77ab-4b4c-ead2a3f23409/mza_8943536361789361395.jpg/600x600bb.jpg",
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/red-line-radio",
       "host": "Barstool Sports",
-      "episode_count": 700,
-      "last_published": "2026-12-07",
+      "episode_count": 701,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
       "itunes_id": "1670705840",
       "title": "P1 with Matt and Tommy",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/59/3d/24593df5-3a1d-bb1e-b723-c445089853d5/mza_1203789523881052632.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/59/3d/24593df5-3a1d-bb1e-b723-c445089853d5/mza_1203789523881052632.jpeg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/63e24225436c36001119fc66",
       "host": "Acast",
-      "episode_count": 695,
-      "last_published": "2026-12-10",
-      "on_chart": false
+      "episode_count": 696,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1529800263",
@@ -754,12 +774,12 @@
     {
       "itunes_id": "1156592336",
       "title": "The Chuck ToddCast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6d/d2/b5/6dd2b587-f42b-33c6-c6ee-86a68feaac0d/mza_6699933283990984395.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6d/d2/b5/6dd2b587-f42b-33c6-c6ee-86a68feaac0d/mza_6699933283990984395.jpg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/1f200e/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c749d540-b5b7-42b1-a855-b33100f844fa/8e017e60-9c2d-418d-97bb-b33100f84504/podcast.rss",
       "host": "Omny / Triton",
       "episode_count": 689,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1701260891",
@@ -767,19 +787,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/af/ca/7aafcaec-4566-1ab3-2aae-1bc87c842f52/mza_18443266153229669284.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.captivate.fm/do-this-not-that/",
       "host": "Captivate",
-      "episode_count": 685,
+      "episode_count": 686,
       "last_published": "2026-12-14",
       "on_chart": false
     },
     {
       "itunes_id": "1256091892",
       "title": "NerdWallet's Smart Money Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/57/b0/4a57b01e-df6a-0c5b-378e-07c8eb88b039/mza_17057213945640981147.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/57/b0/4a57b01e-df6a-0c5b-378e-07c8eb88b039/mza_17057213945640981147.jpeg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/3c99ea/feeds.megaphone.fm/NRD2548999404",
       "host": "Megaphone",
       "episode_count": 678,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "963144241",
@@ -797,8 +817,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/79/a4/c379a4a5-f7c8-4439-a0a2-cd29e4477057/mza_6867949465968852213.png/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/GLD9218176758",
       "host": "Megaphone",
-      "episode_count": 656,
-      "last_published": "2026-12-04",
+      "episode_count": 657,
+      "last_published": "2026-12-09",
       "on_chart": false
     },
     {
@@ -817,8 +837,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/24/9b/ec249b4b-de37-6119-9a20-abee7f026747/mza_15439318216231701568.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/TCP4771071679",
       "host": "Megaphone",
-      "episode_count": 633,
-      "last_published": "2026-12-11",
+      "episode_count": 634,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -827,7 +847,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/98/f2/3798f205-1638-f2bb-b7be-99a4346637a2/mza_16903719543958962168.jpg/600x600bb.jpg",
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/comeback-szn",
       "host": "Barstool Sports",
-      "episode_count": 627,
+      "episode_count": 628,
       "last_published": "2026-12-08",
       "on_chart": false
     },
@@ -864,22 +884,22 @@
     {
       "itunes_id": "1511786733",
       "title": "The Personal Finance Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/00/d5/e100d55c-1801-e556-98e2-3cf1e21ecab8/mza_7728431977720310610.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/00/d5/e100d55c-1801-e556-98e2-3cf1e21ecab8/mza_7728431977720310610.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/LLL5449685314",
       "host": "Megaphone",
       "episode_count": 594,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1751296535",
       "title": "George Kamel",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/7d/cf/347dcffe-dd31-220b-7a21-9d48e06508d8/mza_12414301784980882594.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/7d/cf/347dcffe-dd31-220b-7a21-9d48e06508d8/mza_12414301784980882594.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/georgekamel",
       "host": "Megaphone",
-      "episode_count": 579,
-      "last_published": "2026-12-09",
-      "on_chart": false
+      "episode_count": 580,
+      "last_published": "2026-12-11",
+      "on_chart": true
     },
     {
       "itunes_id": "1090567756",
@@ -897,19 +917,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/5a/0a/555a0ad4-5dbf-9f9d-b205-08e629cc35dd/mza_17473463849753207729.jpeg/170x170bb.png",
       "feed_url": "https://rss.art19.com/talk-easy-with-sam-fragoso",
       "host": "Art19",
-      "episode_count": 573,
+      "episode_count": 574,
       "last_published": "2026-12-06",
       "on_chart": true
     },
     {
       "itunes_id": "1551696865",
       "title": "Macrodosing: Arian Foster and PFT Commenter",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/bd/4d/98bd4d60-a541-8c4b-b31e-550145e4fe7b/mza_8884570418984756306.jpeg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/bd/4d/98bd4d60-a541-8c4b-b31e-550145e4fe7b/mza_8884570418984756306.jpeg/600x600bb.jpg",
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/barstool-podcast-8",
       "host": "Barstool Sports",
-      "episode_count": 565,
-      "last_published": "2026-12-08",
-      "on_chart": true
+      "episode_count": 566,
+      "last_published": "2026-12-15",
+      "on_chart": false
     },
     {
       "itunes_id": "1446527874",
@@ -954,12 +974,12 @@
     {
       "itunes_id": "1227872143",
       "title": "AppStories",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/99/89/42998917-c5d0-57ed-bc19-37aa85cae8e9/mza_18359665569453788458.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/99/89/42998917-c5d0-57ed-bc19-37aa85cae8e9/mza_18359665569453788458.jpg/170x170bb.png",
       "feed_url": "https://feeds.transistor.fm/appstories",
       "host": "Transistor",
-      "episode_count": 513,
+      "episode_count": 514,
       "last_published": "2026-12-07",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1169014616",
@@ -977,8 +997,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/50/41/7f/50417f16-3f82-228d-d640-9f5213bd0791/mza_4738843666461625972.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/nightfalls",
       "host": "Megaphone",
-      "episode_count": 500,
-      "last_published": "2026-12-20",
+      "episode_count": 501,
+      "last_published": "2026-12-22",
       "on_chart": true
     },
     {
@@ -988,7 +1008,7 @@
       "feed_url": "https://theaudible.libsyn.com/rss",
       "host": "Libsyn",
       "episode_count": 498,
-      "last_published": "2026-12-14",
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -997,8 +1017,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/a9/eb/6aa9eb37-baea-b977-4225-71ec57378bef/mza_3622153439230671741.png/170x170bb.png",
       "feed_url": "https://rss2.flightcast.com/ex6dbrt1hjgo3wbcmp1ls284.xml",
       "host": "Flightcast",
-      "episode_count": 493,
-      "last_published": "2026-12-07",
+      "episode_count": 494,
+      "last_published": "2026-12-10",
       "on_chart": true
     },
     {
@@ -1010,6 +1030,16 @@
       "episode_count": 491,
       "last_published": "2026-12-09",
       "on_chart": false
+    },
+    {
+      "itunes_id": "1719657632",
+      "title": "The Tucker Carlson Show",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/1f/9c/1a1f9c6d-67fd-0e33-cdf3-4b62617ea9a6/mza_9226157347267917930.jpg/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/RSV1597324942",
+      "host": "Megaphone",
+      "episode_count": 484,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1605869346",
@@ -1047,8 +1077,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/6f/c6/336fc616-d502-e275-2b71-7cb67da75009/mza_4089989466656231139.jpeg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/candace",
       "host": "Megaphone",
-      "episode_count": 469,
-      "last_published": "2026-12-10",
+      "episode_count": 470,
+      "last_published": "2026-12-15",
       "on_chart": true
     },
     {
@@ -1058,7 +1088,7 @@
       "feed_url": "https://feeds.megaphone.fm/hubermanlab",
       "host": "Megaphone",
       "episode_count": 467,
-      "last_published": "2026-12-10",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -1134,12 +1164,12 @@
     {
       "itunes_id": "1701165010",
       "title": "A Beginner's Guide to AI",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/bb/32/81bb32ff-f7e8-a334-e15f-d5400d700387/mza_8503241820191122343.jpeg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/bb/32/81bb32ff-f7e8-a334-e15f-d5400d700387/mza_8503241820191122343.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6953b9ead0c0aeaf12bcbd70",
       "host": "Acast",
       "episode_count": 437,
       "last_published": "2026-12-12",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1131628553",
@@ -1157,9 +1187,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8e/72/75/8e72753b-a737-f153-7bbb-ea2f9c6e6ba9/mza_2686205069985997577.jpg/600x600bb.jpg",
       "feed_url": "https://feed.podbean.com/DailyGracePodcast/feed.xml",
       "host": "Podbean",
-      "episode_count": 429,
-      "last_published": "2026-12-01",
+      "episode_count": 430,
+      "last_published": "2026-12-08",
       "on_chart": false
+    },
+    {
+      "itunes_id": "1657458632",
+      "title": "Stavvy's World",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/ae/52/0eae52bf-5236-e283-7938-28d91e1820e0/mza_3099432660874981459.jpg/170x170bb.png",
+      "feed_url": "https://feeds.simplecast.com/Fa0PP4fl",
+      "host": "Simplecast",
+      "episode_count": 424,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1133618045",
@@ -1170,16 +1210,6 @@
       "episode_count": 424,
       "last_published": "2026-12-10",
       "on_chart": false
-    },
-    {
-      "itunes_id": "1657458632",
-      "title": "Stavvy's World",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/ae/52/0eae52bf-5236-e283-7938-28d91e1820e0/mza_3099432660874981459.jpg/170x170bb.png",
-      "feed_url": "https://feeds.simplecast.com/Fa0PP4fl",
-      "host": "Simplecast",
-      "episode_count": 423,
-      "last_published": "2026-12-10",
-      "on_chart": true
     },
     {
       "itunes_id": "1256829899",
@@ -1204,22 +1234,22 @@
     {
       "itunes_id": "1258635512",
       "title": "Radio Atlantic",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/5e/41/135e41d6-dbc8-66b9-1367-460ac0f5e6c0/mza_2058775075235418486.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/5e/41/135e41d6-dbc8-66b9-1367-460ac0f5e6c0/mza_2058775075235418486.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/radioatlantic",
       "host": "Megaphone",
-      "episode_count": 414,
-      "last_published": "2026-12-08",
-      "on_chart": false
+      "episode_count": 415,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1475699244",
       "title": "Our Curious Amalgam",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d9/31/b1/d931b1f6-927b-f548-7779-6c0686024c8c/mza_635305305757756210.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d9/31/b1/d931b1f6-927b-f548-7779-6c0686024c8c/mza_635305305757756210.jpg/170x170bb.png",
       "feed_url": "https://feeds.transistor.fm/our-curious-amalgam",
       "host": "Transistor",
       "episode_count": 413,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1494989268",
@@ -1254,12 +1284,12 @@
     {
       "itunes_id": "1896829899",
       "title": "SSundee",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/39/e1/bb39e19b-4b0a-b720-7832-8f524ea22efe/mza_12423747276025257430.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/39/e1/bb39e19b-4b0a-b720-7832-8f524ea22efe/mza_12423747276025257430.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/IKLKT9170777481",
       "host": "Megaphone",
-      "episode_count": 397,
+      "episode_count": 398,
       "last_published": "2026-12-14",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1365972671",
@@ -1274,12 +1304,12 @@
     {
       "itunes_id": "1553334816",
       "title": "A Little Bit Culty",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5e/ef/d0/5eefd0b8-8a88-d248-e451-383b6f1f884d/mza_18060205356016660955.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5e/ef/d0/5eefd0b8-8a88-d248-e451-383b6f1f884d/mza_18060205356016660955.jpeg/170x170bb.png",
       "feed_url": "https://rss.pdrl.fm/894de1/feeds.acast.com/public/shows/6ae8baec375d48fb430b9032",
       "host": "Acast",
       "episode_count": 393,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1566731706",
@@ -1294,12 +1324,12 @@
     {
       "itunes_id": "1596728253",
       "title": "Digital Foundry Direct Weekly",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/2d/21/b12d218b-56ec-61dc-7bf9-cf2d8d0b1a22/mza_3170010520499250636.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/2d/21/b12d218b-56ec-61dc-7bf9-cf2d8d0b1a22/mza_3170010520499250636.jpg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/69f9a6533a143563edc22e7f",
       "host": "Acast",
-      "episode_count": 380,
-      "last_published": "2026-12-07",
-      "on_chart": false
+      "episode_count": 381,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1544833260",
@@ -1314,12 +1344,12 @@
     {
       "itunes_id": "1245002988",
       "title": "80,000 Hours Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/ca/c2/1ecac2c7-a567-01ee-8bbe-80145ef185e3/mza_1975528560600666532.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/ca/c2/1ecac2c7-a567-01ee-8bbe-80145ef185e3/mza_1975528560600666532.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.transistor.fm/80000-hours-podcast",
       "host": "Transistor",
       "episode_count": 378,
       "last_published": "2026-12-11",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1536352412",
@@ -1337,7 +1367,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/ef/3d/4bef3d1c-c086-af11-5280-2f5cf7d1c4c9/mza_15067720918602948777.png/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/TGBEU1596324742",
       "host": "Megaphone",
-      "episode_count": 363,
+      "episode_count": 364,
       "last_published": "2026-12-07",
       "on_chart": true
     },
@@ -1347,7 +1377,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/6b/83/2a6b830c-da57-31f3-9bc6-eb34b56aaaa7/mza_2112252473885241390.jpg/170x170bb.png",
       "feed_url": "https://feeds.megaphone.fm/YMH8516456556",
       "host": "Megaphone",
-      "episode_count": 352,
+      "episode_count": 353,
       "last_published": "2026-12-07",
       "on_chart": true
     },
@@ -1367,48 +1397,48 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/50/13/e2/5013e298-d39b-f8da-1bec-edc27d3f7c74/mza_11319126296776257617.jpeg/170x170bb.png",
       "feed_url": null,
       "host": "Unknown",
-      "episode_count": 345,
-      "last_published": "2026-12-04",
+      "episode_count": 346,
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
       "itunes_id": "1515834398",
       "title": "Smart Home Insider",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/79/2b/2f/792b2f6a-eb1b-3d87-336b-2639d55c07e4/mza_3582277135157383213.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/79/2b/2f/792b2f6a-eb1b-3d87-336b-2639d55c07e4/mza_3582277135157383213.jpg/170x170bb.png",
       "feed_url": "https://feeds.transistor.fm/homekit",
       "host": "Transistor",
       "episode_count": 341,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1538450955",
       "title": "A New Untold Story",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/29/39/47/29394719-5fb2-341a-271b-ebc02365f54f/mza_8949047900830085336.jpeg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/29/39/47/29394719-5fb2-341a-271b-ebc02365f54f/mza_8949047900830085336.jpeg/600x600bb.jpg",
       "feed_url": "https://mcsorleys.barstoolsports.com/feed/a-new-untold-story",
       "host": "Barstool Sports",
       "episode_count": 334,
       "last_published": "2026-12-03",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1723943281",
       "title": "Primary Technology",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/59/7d/67597d7e-d4d5-7ece-8cdf-f5f64feff787/mza_6687276585359038551.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/59/7d/67597d7e-d4d5-7ece-8cdf-f5f64feff787/mza_6687276585359038551.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.transistor.fm/primary-technology",
       "host": "Transistor",
       "episode_count": 322,
       "last_published": "2026-12-10",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1537872799",
       "title": "For the Gospel Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/79/b3/1479b3c6-4fee-36bb-d86a-5d97ec4c0838/mza_15579334987112254575.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/f4/ba/aef4ba7a-3c9a-8658-5a39-1f56059e4d56/mza_15747313381012651087.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/1447756.rss",
       "host": "Buzzsprout",
       "episode_count": 320,
-      "last_published": "2026-12-10",
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -1427,19 +1457,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/a1/59/aea15900-c4cb-66aa-3c78-e5420d7a4021/mza_15181857553952061121.jpg/170x170bb.png",
       "feed_url": "https://feeds.simplecast.com/PyEtuSmK",
       "host": "Simplecast",
-      "episode_count": 312,
+      "episode_count": 314,
       "last_published": "2026-12-13",
       "on_chart": true
     },
     {
       "itunes_id": "1481898329",
       "title": "ShxtsNGigs",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/c8/c1/7fc8c1e7-2793-3dfb-755a-c4678ea4363b/mza_16359112044297367251.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/c8/c1/7fc8c1e7-2793-3dfb-755a-c4678ea4363b/mza_16359112044297367251.jpeg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/6477204262b0900011c3fb37",
       "host": "Acast",
       "episode_count": 309,
       "last_published": "2026-12-07",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1627891759",
@@ -1447,19 +1477,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/50/2a/5e/502a5e3a-1b77-676e-6422-60f66bf1d68f/mza_12854352421056200767.jpeg/170x170bb.png",
       "feed_url": "https://feeds.acast.com/public/shows/63e7cb3476a4a4001004ca4e",
       "host": "Acast",
-      "episode_count": 307,
-      "last_published": "2026-12-10",
+      "episode_count": 308,
+      "last_published": "2026-12-11",
       "on_chart": true
     },
     {
       "itunes_id": "1560751222",
       "title": "All the Hacks: Money, Points & Life",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/25/ce/4e25ce8a-998f-197d-fca7-98f624434d7f/mza_13655246230400093108.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/25/ce/4e25ce8a-998f-197d-fca7-98f624434d7f/mza_13655246230400093108.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.transistor.fm/all-the-hacks",
       "host": "Transistor",
       "episode_count": 306,
       "last_published": "2026-12-02",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1346314086",
@@ -1467,8 +1497,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/9e/13/429e13c5-6109-0501-ae45-393498ee9672/mza_8552911192466246567.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/67585d9cc705e441796ddaf6",
       "host": "Acast",
-      "episode_count": 302,
-      "last_published": "2026-12-08",
+      "episode_count": 303,
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -1488,7 +1518,7 @@
       "feed_url": "https://feeds.megaphone.fm/FSMI7575968096",
       "host": "Megaphone",
       "episode_count": 297,
-      "last_published": "2026-12-01",
+      "last_published": "2026-12-08",
       "on_chart": true
     },
     {
@@ -1607,7 +1637,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/07/e4/2607e41c-330e-c1e5-45db-b529a9ee2d7d/mza_15517120161772684229.jpeg/170x170bb.png",
       "feed_url": "https://rss.libsyn.com/shows/409379/destinations/3389264.xml",
       "host": "Libsyn",
-      "episode_count": 248,
+      "episode_count": 249,
       "last_published": "2026-12-06",
       "on_chart": true
     },
@@ -1664,12 +1694,12 @@
     {
       "itunes_id": "1606809265",
       "title": "Trying Not to Care",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/72/00/be7200c4-f120-94e2-a6d8-3aed3fa5a9c0/mza_5302945902464215756.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/72/00/be7200c4-f120-94e2-a6d8-3aed3fa5a9c0/mza_5302945902464215756.jpg/170x170bb.png",
       "feed_url": "https://audioboom.com/channels/5085605.rss",
       "host": "Audioboom",
-      "episode_count": 235,
-      "last_published": "2026-12-07",
-      "on_chart": false
+      "episode_count": 236,
+      "last_published": "2026-12-14",
+      "on_chart": true
     },
     {
       "itunes_id": "1482455669",
@@ -1677,7 +1707,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/e6/8e/ade68ebd-a384-06bc-ce9b-9467d8f3a146/mza_12700451613655739902.jpg/170x170bb.png",
       "feed_url": "https://feeds.fountain.fm/UZSKQcrOnhqYS1JopxGg",
       "host": "Fountain",
-      "episode_count": 234,
+      "episode_count": 235,
       "last_published": "2026-12-11",
       "on_chart": true
     },
@@ -1708,7 +1738,7 @@
       "feed_url": "https://feeds.megaphone.fm/TAMTD8073577965",
       "host": "Megaphone",
       "episode_count": 229,
-      "last_published": "2026-11-29",
+      "last_published": "2026-12-07",
       "on_chart": false
     },
     {
@@ -1734,7 +1764,7 @@
     {
       "itunes_id": "1711332691",
       "title": "Mindset Mastery Moments with Dr. Alisa Whyte",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/f3/5a/d4f35aa0-35e0-73c2-2eb9-c0c0ea7d669a/mza_5766236320463705250.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/ae/59/12ae596b-b305-b916-2f8b-aaa31716a62e/mza_6912192562981574491.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2416713.rss",
       "host": "Buzzsprout",
       "episode_count": 224,
@@ -1754,7 +1784,7 @@
     {
       "itunes_id": "1693209578",
       "title": "Embracing Marketing Mistakes",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/bc/01/9bbc01c8-7544-b226-7ac7-22996e605f01/mza_14014104088667887360.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/f9/0e/a0f90e08-ef7b-9782-6d6f-1f7664a43acd/mza_6321305783463581069.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2206375.rss",
       "host": "Buzzsprout",
       "episode_count": 218,
@@ -1784,12 +1814,22 @@
     {
       "itunes_id": "1703506844",
       "title": "The Independent: A Notre Dame Football Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4b/aa/a0/4baaa0be-5999-389b-1de3-15b4fbfd7134/mza_12317448393337702664.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4b/aa/a0/4baaa0be-5999-389b-1de3-15b4fbfd7134/mza_12317448393337702664.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.simplecast.com/18GNLzZS",
       "host": "Simplecast",
       "episode_count": 199,
       "last_published": "2026-12-12",
-      "on_chart": true
+      "on_chart": false
+    },
+    {
+      "itunes_id": "1837415115",
+      "title": "Sharp or Square",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/ea/ab/95eaab24-0a90-d447-20cc-abf4422d1d4b/mza_3606036231958503808.jpg/600x600bb.jpg",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/291fe8ed-f80d-4107-9ee1-b34c015266d0/51f38aeb-0341-43f7-a21b-b34c01526b07/podcast.rss",
+      "host": "Omny / Triton",
+      "episode_count": 199,
+      "last_published": "2026-12-14",
+      "on_chart": false
     },
     {
       "itunes_id": "1838865699",
@@ -1797,19 +1837,9 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/49/f1/5549f127-c783-fb72-a51f-be0fbef4b029/mza_10610534269109822999.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/68b7d0f7d6e2cdaa26338841",
       "host": "Acast",
-      "episode_count": 198,
+      "episode_count": 199,
       "last_published": "2026-12-14",
       "on_chart": false
-    },
-    {
-      "itunes_id": "1837415115",
-      "title": "Sharp or Square",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/ea/ab/95eaab24-0a90-d447-20cc-abf4422d1d4b/mza_3606036231958503808.jpg/170x170bb.png",
-      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/291fe8ed-f80d-4107-9ee1-b34c015266d0/51f38aeb-0341-43f7-a21b-b34c01526b07/podcast.rss",
-      "host": "Omny / Triton",
-      "episode_count": 197,
-      "last_published": "2026-12-08",
-      "on_chart": true
     },
     {
       "itunes_id": "1626354833",
@@ -1858,7 +1888,7 @@
       "feed_url": "https://feeds.megaphone.fm/RM4031649020",
       "host": "Megaphone",
       "episode_count": 180,
-      "last_published": "2026-12-11",
+      "last_published": "2026-12-14",
       "on_chart": true
     },
     {
@@ -1894,12 +1924,12 @@
     {
       "itunes_id": "1742968315",
       "title": "Wild Card with Rachel Martin",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/e5/1e/e7e51e20-7079-5ed2-23c4-ca8d587f8618/mza_17439789598537751202.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/e5/1e/e7e51e20-7079-5ed2-23c4-ca8d587f8618/mza_17439789598537751202.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.npr.org/510379/podcast.xml",
-      "host": "Simplecast",
+      "host": "Other/Self-Hosted",
       "episode_count": 171,
       "last_published": "2026-12-03",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1738794415",
@@ -1928,8 +1958,18 @@
       "feed_url": "https://feeds.megaphone.fm/sleepyhistory",
       "host": "Megaphone",
       "episode_count": 165,
-      "last_published": "2026-12-31",
+      "last_published": "2026-12-29",
       "on_chart": true
+    },
+    {
+      "itunes_id": "1700725168",
+      "title": "Let's Be Honest with Kristin Cavallari",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/a9/0c/d0a90c62-a486-a4a9-9b6f-abb42a16b017/mza_11604573945160742738.jpeg/600x600bb.jpg",
+      "feed_url": "https://rss.art19.com/lets-be-honest-with-kristin-cavallari",
+      "host": "Art19",
+      "episode_count": 164,
+      "last_published": "2026-12-15",
+      "on_chart": false
     },
     {
       "itunes_id": "1049420219",
@@ -1939,16 +1979,6 @@
       "host": "Megaphone",
       "episode_count": 164,
       "last_published": "2026-12-01",
-      "on_chart": false
-    },
-    {
-      "itunes_id": "1700725168",
-      "title": "Let's Be Honest with Kristin Cavallari",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/a9/0c/d0a90c62-a486-a4a9-9b6f-abb42a16b017/mza_11604573945160742738.jpeg/600x600bb.jpg",
-      "feed_url": "https://rss.art19.com/lets-be-honest-with-kristin-cavallari",
-      "host": "Art19",
-      "episode_count": 163,
-      "last_published": "2026-12-08",
       "on_chart": false
     },
     {
@@ -2128,7 +2158,7 @@
       "feed_url": "https://rss.buzzsprout.com/2501682.rss",
       "host": "Buzzsprout",
       "episode_count": 115,
-      "last_published": "2026-12-08",
+      "last_published": "2026-12-11",
       "on_chart": false
     },
     {
@@ -2177,7 +2207,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/dd/ac/06ddacad-bbe8-ece5-0233-aa9c88dee86c/mza_13022894497190705437.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6a744713aa557e62dc022d60",
       "host": "Acast",
-      "episode_count": 105,
+      "episode_count": 106,
       "last_published": "2026-12-10",
       "on_chart": false
     },
@@ -2197,19 +2227,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/17/79/b6177931-d0e5-c0de-68d3-880cded9ac18/mza_9100905560111063966.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6a6a4a58a585d3be788d8056",
       "host": "Acast",
-      "episode_count": 102,
-      "last_published": "2026-12-01",
+      "episode_count": 103,
+      "last_published": "2026-12-08",
       "on_chart": false
     },
     {
       "itunes_id": "1305908387",
       "title": "The David Frum Show",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/80/b0/8e80b0e4-9f9a-c1ca-62b2-59e353cd1dfb/mza_1357370557172296894.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/80/b0/8e80b0e4-9f9a-c1ca-62b2-59e353cd1dfb/mza_1357370557172296894.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/thedavidfrumshow",
       "host": "Megaphone",
       "episode_count": 101,
       "last_published": "2026-12-09",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1367963156",
@@ -2224,12 +2254,12 @@
     {
       "itunes_id": "1875984132",
       "title": "The Real Report with Tony Yayo and Uncle Murda",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/98/a6/45/98a645fe-a63c-cc3b-9ebd-f9b3e369802c/mza_14407181442670832094.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/98/a6/45/98a645fe-a63c-cc3b-9ebd-f9b3e369802c/mza_14407181442670832094.jpg/170x170bb.png",
       "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8378e0d6-e0bf-4426-b35b-b3e900f219bb/db3112d7-5818-4e64-b076-b3e900f21e30/podcast.rss",
       "host": "Omny / Triton",
-      "episode_count": 85,
+      "episode_count": 86,
       "last_published": "2026-12-09",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "1775300814",
@@ -2324,12 +2354,12 @@
     {
       "itunes_id": "1834477502",
       "title": "Zero to Well-Read",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/8d/0b/e88d0b3e-5389-4399-fe18-76dc46506402/mza_8013164131159207161.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/8d/0b/e88d0b3e-5389-4399-fe18-76dc46506402/mza_8013164131159207161.jpg/600x600bb.jpg",
       "feed_url": "https://feeds.megaphone.fm/ARML5239917426",
       "host": "Megaphone",
       "episode_count": 73,
       "last_published": "2026-12-08",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1800771701",
@@ -2370,6 +2400,16 @@
       "episode_count": 67,
       "last_published": "2026-09-09",
       "on_chart": false
+    },
+    {
+      "itunes_id": "1838511303",
+      "title": "Crimes Of Reddit with Sabrina Deana-Roga & Alexis Linkletter",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/df/11/eddf118b-beca-7bfa-3d00-0a7ff5772edd/mza_4340809228040204355.jpg/170x170bb.png",
+      "feed_url": "https://rss.amperwave.net/v2/feed/audacynetwork/crimesof",
+      "host": "AmperWave (Audacy)",
+      "episode_count": 67,
+      "last_published": "2026-12-22",
+      "on_chart": true
     },
     {
       "itunes_id": "1840154537",
@@ -2464,12 +2504,12 @@
     {
       "itunes_id": "1844409167",
       "title": "Business History",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/0c/0b/8b0c0bb3-5b57-366b-3677-625dd3c93bd1/mza_1914514773498119432.jpg/170x170bb.png",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/0c/0b/8b0c0bb3-5b57-366b-3677-625dd3c93bd1/mza_1914514773498119432.jpg/600x600bb.jpg",
       "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/7f3d9150-a284-4eb5-afdd-b36b012c131c/d0eda9ea-f1f7-4dbc-aeac-b36b012c1726/podcast.rss",
       "host": "Omny / Triton",
       "episode_count": 58,
       "last_published": "2026-12-02",
-      "on_chart": true
+      "on_chart": false
     },
     {
       "itunes_id": "1755770502",
@@ -2497,8 +2537,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/85/5c/2e855ca5-e494-12cf-8bd9-b4275fa13f36/mza_9760196089101041342.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.libsyn.com/632739/rss",
       "host": "Libsyn",
-      "episode_count": 55,
-      "last_published": "2026-12-08",
+      "episode_count": 56,
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -2544,7 +2584,7 @@
     {
       "itunes_id": "1896788254",
       "title": "For Stepper's Only Podcast: Raw UnCut and Unedited",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/f7/61/76f76196-8b7b-22f1-6d7c-50bcd690e666/mza_8815695556828856751.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/6e/41/546e41fc-7457-9d2e-ed1c-8808d20d6437/mza_7869423400461889006.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2619313.rss",
       "host": "Buzzsprout",
       "episode_count": 50,
@@ -2607,9 +2647,19 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/d1/9c/93d19ce1-9e66-052b-f6dd-85b04c33ce31/mza_9317689713513636454.jpg/170x170bb.png",
       "feed_url": "https://rss2.flightcast.com/mqmgmtnt1tf3r7iyurohb3ib.xml",
       "host": "Flightcast",
-      "episode_count": 44,
-      "last_published": "2026-12-01",
+      "episode_count": 45,
+      "last_published": "2026-12-08",
       "on_chart": true
+    },
+    {
+      "itunes_id": "1877266132",
+      "title": "The Person Who Believed In Me with David Begnaud",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c3/60/15/c3601517-0586-cd0c-b08c-4ea95727da44/mza_8768441501299510340.jpg/600x600bb.jpg",
+      "feed_url": "https://rss2.flightcast.com/au8xi1zc2nsj66h2yf2oyrkj.xml",
+      "host": "Flightcast",
+      "episode_count": 44,
+      "last_published": "2026-12-14",
+      "on_chart": false
     },
     {
       "itunes_id": "1876968955",
@@ -2619,16 +2669,6 @@
       "host": "Omny / Triton",
       "episode_count": 43,
       "last_published": "2026-12-01",
-      "on_chart": false
-    },
-    {
-      "itunes_id": "1877266132",
-      "title": "The Person Who Believed In Me with David Begnaud",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c3/60/15/c3601517-0586-cd0c-b08c-4ea95727da44/mza_8768441501299510340.jpg/600x600bb.jpg",
-      "feed_url": "https://rss2.flightcast.com/au8xi1zc2nsj66h2yf2oyrkj.xml",
-      "host": "Flightcast",
-      "episode_count": 43,
-      "last_published": "2026-11-30",
       "on_chart": false
     },
     {
@@ -2687,8 +2727,8 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6c/e9/f8/6ce9f8d0-4c4a-0396-64db-f3f7f6c02efb/mza_12587564008542980407.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/69c4c11f217ea6ceb706debc",
       "host": "Acast",
-      "episode_count": 37,
-      "last_published": "2026-12-06",
+      "episode_count": 38,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -2804,7 +2844,7 @@
     {
       "itunes_id": "1850785481",
       "title": "We Are Spiraling",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/04/46/6f0446a4-cda0-a975-9f6b-7fe43ad650d1/mza_13804967371473069748.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/91/ef/0991eff8-43ed-a7b5-e2bd-3a6cc81d81b5/mza_8484239746290388164.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2551823.rss",
       "host": "Buzzsprout",
       "episode_count": 29,
@@ -2858,7 +2898,7 @@
       "feed_url": "https://feeds.megaphone.fm/YAP2427560641",
       "host": "Megaphone",
       "episode_count": 25,
-      "last_published": "2026-12-01",
+      "last_published": "2026-12-08",
       "on_chart": false
     },
     {
@@ -2869,6 +2909,16 @@
       "host": "Other/Self-Hosted",
       "episode_count": 25,
       "last_published": "2026-11-19",
+      "on_chart": false
+    },
+    {
+      "itunes_id": "6788060249",
+      "title": "What Comes Next with Arun",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/30/17/01/301701b5-deac-b2db-77e0-31796566f340/mza_16602238876650304614.jpg/600x600bb.jpg",
+      "feed_url": "https://feeds.simplecast.com/mT51fANM",
+      "host": "Simplecast",
+      "episode_count": 24,
+      "last_published": "2026-12-10",
       "on_chart": false
     },
     {
@@ -2899,16 +2949,6 @@
       "host": "Acast",
       "episode_count": 23,
       "last_published": "2026-07-30",
-      "on_chart": false
-    },
-    {
-      "itunes_id": "6788060249",
-      "title": "What Comes Next with Arun",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/30/17/01/301701b5-deac-b2db-77e0-31796566f340/mza_16602238876650304614.jpg/600x600bb.jpg",
-      "feed_url": "https://feeds.simplecast.com/mT51fANM",
-      "host": "Simplecast",
-      "episode_count": 23,
-      "last_published": "2026-12-08",
       "on_chart": false
     },
     {
@@ -2944,12 +2984,12 @@
     {
       "itunes_id": "478840375",
       "title": "This Week in Tech (Video)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/df/01/4adf012c-e792-dae4-a96c-807d7ae2e6cc/mza_3325505634814590375.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/df/01/4adf012c-e792-dae4-a96c-807d7ae2e6cc/mza_3325505634814590375.jpg/170x170bb.png",
       "feed_url": "https://feeds.twit.tv/twit_video_hd.xml",
       "host": "TWiT",
       "episode_count": 21,
       "last_published": "2026-12-14",
-      "on_chart": false
+      "on_chart": true
     },
     {
       "itunes_id": "425659636",
@@ -3064,12 +3104,22 @@
     {
       "itunes_id": "1896344403",
       "title": "Cigar Aficionado Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/2e/55/232e55ea-5922-0d47-fae8-d9a3ed1189fc/mza_9086810713797000521.jpg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/96/8f/1d968fbc-bc18-9c13-683e-437651625470/mza_18303749370443557070.jpg/600x600bb.jpg",
       "feed_url": "https://rss.buzzsprout.com/2616085.rss",
       "host": "Buzzsprout",
       "episode_count": 15,
       "last_published": "2026-12-09",
       "on_chart": false
+    },
+    {
+      "itunes_id": "6803240325",
+      "title": "The Permanent Questions With David Brooks",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/84/51/fd/8451fd9a-b37d-7660-10a7-cfc1a2cef4d1/mza_14608455056506575971.png/170x170bb.png",
+      "feed_url": "https://feeds.megaphone.fm/permanentquestions",
+      "host": "Megaphone",
+      "episode_count": 15,
+      "last_published": "2026-12-06",
+      "on_chart": true
     },
     {
       "itunes_id": "6807923336",
@@ -3084,22 +3134,12 @@
     {
       "itunes_id": "6821706863",
       "title": "The Kyle Buchanan Show",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c4/c2/f8/c4c2f86a-49c1-440f-f978-ce736f94a273/mza_10940394347733369982.jpeg/600x600bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/19/d7/16/19d7160b-f0a4-10c1-8d5c-43a984003254/mza_856223492229314312.jpeg/600x600bb.jpg",
       "feed_url": "https://feeds.acast.com/public/shows/6acbd82fd3bfab176e6dcba4",
       "host": "Acast",
       "episode_count": 15,
-      "last_published": "2026-12-08",
+      "last_published": "2026-12-11",
       "on_chart": false
-    },
-    {
-      "itunes_id": "6803240325",
-      "title": "The Permanent Questions With David Brooks",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/84/51/fd/8451fd9a-b37d-7660-10a7-cfc1a2cef4d1/mza_14608455056506575971.png/170x170bb.png",
-      "feed_url": "https://feeds.megaphone.fm/permanentquestions",
-      "host": "Megaphone",
-      "episode_count": 14,
-      "last_published": "2026-12-06",
-      "on_chart": true
     },
     {
       "itunes_id": "6808978952",
@@ -3119,6 +3159,16 @@
       "host": "Transistor",
       "episode_count": 14,
       "last_published": "2026-11-24",
+      "on_chart": false
+    },
+    {
+      "itunes_id": "1896466787",
+      "title": "ON THE COUCH",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/50/61/fd50613a-68bc-fcc9-b490-4e62bde94344/mza_12745631808333706425.jpeg/600x600bb.jpg",
+      "feed_url": "https://feeds.acast.com/public/shows/69fce2e32b71c054a3663df7",
+      "host": "Acast",
+      "episode_count": 13,
+      "last_published": "2026-12-15",
       "on_chart": false
     },
     {
@@ -3142,13 +3192,13 @@
       "on_chart": false
     },
     {
-      "itunes_id": "1896466787",
-      "title": "ON THE COUCH",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/50/61/fd50613a-68bc-fcc9-b490-4e62bde94344/mza_12745631808333706425.jpeg/600x600bb.jpg",
-      "feed_url": "https://feeds.acast.com/public/shows/69fce2e32b71c054a3663df7",
-      "host": "Acast",
-      "episode_count": 12,
-      "last_published": "2026-12-01",
+      "itunes_id": "6789604075",
+      "title": "Hold the Pattern",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/16/75/ed1675bb-d078-d1e8-3546-9fef454727d5/mza_7389221445397177939.jpg/600x600bb.jpg",
+      "feed_url": "https://feeds.transistor.fm/hold-the-pattern-with-jack-graham-and-jeremiah-johnston",
+      "host": "Transistor",
+      "episode_count": 13,
+      "last_published": "2026-12-14",
       "on_chart": false
     },
     {
@@ -3162,16 +3212,6 @@
       "on_chart": false
     },
     {
-      "itunes_id": "6789604075",
-      "title": "Hold the Pattern",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/16/75/ed1675bb-d078-d1e8-3546-9fef454727d5/mza_7389221445397177939.jpg/600x600bb.jpg",
-      "feed_url": "https://feeds.transistor.fm/hold-the-pattern-with-jack-graham-and-jeremiah-johnston",
-      "host": "Transistor",
-      "episode_count": 12,
-      "last_published": "2026-11-30",
-      "on_chart": false
-    },
-    {
       "itunes_id": "6789198595",
       "title": "Better in Person with Stephen Dubner",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/3a/cc/8c3acc05-1d0d-7ff1-121e-bc9fdb9a9705/mza_10068821893430063461.jpg/600x600bb.jpg",
@@ -3182,6 +3222,16 @@
       "on_chart": false
     },
     {
+      "itunes_id": "6817330100",
+      "title": "Bots Don't Cry",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dd/e4/49/dde449d4-5264-cad6-316b-87dd9a41c3ac/mza_2576793527310893825.jpg/600x600bb.jpg",
+      "feed_url": "https://rss.buzzsprout.com/2653741.rss",
+      "host": "Buzzsprout",
+      "episode_count": 11,
+      "last_published": "2026-12-15",
+      "on_chart": false
+    },
+    {
       "itunes_id": "6816250455",
       "title": "Is She Game?",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3f/cc/7b/3fcc7bf1-8015-ba12-d1b8-4c47e4eaa4ad/mza_17488934051483997947.jpeg/600x600bb.jpg",
@@ -3189,16 +3239,6 @@
       "host": "Art19",
       "episode_count": 11,
       "last_published": "2026-12-11",
-      "on_chart": false
-    },
-    {
-      "itunes_id": "6817330100",
-      "title": "Bots Don't Cry",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dd/e4/49/dde449d4-5264-cad6-316b-87dd9a41c3ac/mza_2576793527310893825.jpg/600x600bb.jpg",
-      "feed_url": "https://rss.buzzsprout.com/2653741.rss",
-      "host": "Buzzsprout",
-      "episode_count": 10,
-      "last_published": "2026-12-01",
       "on_chart": false
     },
     {
