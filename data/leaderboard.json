@@ -12546,7 +12546,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/goodnightbedtimestories",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-15",
@@ -29001,7 +29001,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/SBbml57i",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-15",
@@ -48145,7 +48145,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/6b1ac1d7c291d40ae09ba3ac",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-15",
@@ -49295,7 +49295,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/62b0ada25c7ea10012f541cb",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-15",
@@ -70739,7 +70739,7 @@
           "last_published": "2026-12-09",
           "schedule": null,
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": null,
           "podcast_guid": null,
           "metadata_observed_on": null,
@@ -76370,7 +76370,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://defensivesecurity.org/feed/podcast/",
           "podcast_guid": "a90c02a5-73b4-5456-a80f-a9c15e5f4bc4",
           "metadata_observed_on": "2026-12-15",
