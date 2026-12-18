@@ -31535,112 +31535,112 @@
     },
     {
       "date": "2026-12-18",
-      "total_shows": 1704,
+      "total_shows": 1703,
       "platforms": [
         {
           "name": "Megaphone",
-          "count": 468,
-          "share": 27.5,
+          "count": 462,
+          "share": 27.1,
           "rank": 1
         },
         {
           "name": "Simplecast",
-          "count": 220,
-          "share": 12.9,
+          "count": 216,
+          "share": 12.7,
           "rank": 2
         },
         {
           "name": "Omny / Triton",
-          "count": 146,
-          "share": 8.6,
+          "count": 149,
+          "share": 8.7,
           "rank": 3
         },
         {
           "name": "Art19",
-          "count": 133,
-          "share": 7.8,
+          "count": 135,
+          "share": 7.9,
           "rank": 4
         },
         {
           "name": "Libsyn",
-          "count": 114,
-          "share": 6.7,
+          "count": 116,
+          "share": 6.8,
           "rank": 5
         },
         {
           "name": "Acast",
-          "count": 99,
-          "share": 5.8,
+          "count": 101,
+          "share": 5.9,
           "rank": 6
         },
         {
           "name": "Audioboom",
-          "count": 53,
-          "share": 3.1,
+          "count": 51,
+          "share": 3.0,
           "rank": 7
         },
         {
           "name": "Other/Self-Hosted",
-          "count": 40,
-          "share": 2.3,
+          "count": 47,
+          "share": 2.8,
           "rank": 8
         },
         {
           "name": "AmperWave (Audacy)",
-          "count": 39,
+          "count": 40,
           "share": 2.3,
           "rank": 9
         },
         {
           "name": "Conflicting observations",
-          "count": 36,
-          "share": 2.1,
+          "count": 34,
+          "share": 2.0,
           "rank": 10
         },
         {
           "name": "Buzzsprout",
-          "count": 34,
-          "share": 2.0,
+          "count": 33,
+          "share": 1.9,
           "rank": 11
         },
         {
-          "name": "Podbean",
+          "name": "Spreaker",
           "count": 33,
           "share": 1.9,
           "rank": 12
         },
         {
-          "name": "Spotify/Anchor",
-          "count": 33,
+          "name": "Podbean",
+          "count": 32,
           "share": 1.9,
           "rank": 13
         },
         {
-          "name": "Spreaker",
-          "count": 31,
+          "name": "Spotify/Anchor",
+          "count": 30,
           "share": 1.8,
           "rank": 14
         },
         {
           "name": "Unknown",
-          "count": 31,
+          "count": 30,
           "share": 1.8,
           "rank": 15
         },
         {
           "name": "Blubrry",
-          "count": 23,
+          "count": 22,
           "share": 1.3,
           "rank": 16
         },
         {
-          "name": "PRX",
-          "count": 17,
-          "share": 1.0,
+          "name": "Transistor",
+          "count": 20,
+          "share": 1.2,
           "rank": 17
         },
         {
-          "name": "RedCircle",
+          "name": "PRX",
           "count": 17,
           "share": 1.0,
           "rank": 18
@@ -31652,63 +31652,63 @@
           "rank": 19
         },
         {
-          "name": "Transistor",
-          "count": 14,
-          "share": 0.8,
+          "name": "RedCircle",
+          "count": 16,
+          "share": 0.9,
           "rank": 20
         },
         {
-          "name": "Captivate",
-          "count": 12,
-          "share": 0.7,
+          "name": "BBC",
+          "count": 13,
+          "share": 0.8,
           "rank": 21
         },
         {
-          "name": "BBC",
+          "name": "Captivate",
           "count": 11,
           "share": 0.6,
           "rank": 22
         },
         {
           "name": "Fireside",
-          "count": 9,
-          "share": 0.5,
+          "count": 10,
+          "share": 0.6,
           "rank": 23
-        },
-        {
-          "name": "Flightcast",
-          "count": 9,
-          "share": 0.5,
-          "rank": 24
-        },
-        {
-          "name": "RSS.com",
-          "count": 9,
-          "share": 0.5,
-          "rank": 25
         },
         {
           "name": "American Public Media",
           "count": 8,
           "share": 0.5,
+          "rank": 24
+        },
+        {
+          "name": "Flightcast",
+          "count": 8,
+          "share": 0.5,
+          "rank": 25
+        },
+        {
+          "name": "RSS.com",
+          "count": 7,
+          "share": 0.4,
           "rank": 26
         },
         {
           "name": "SoundCloud",
-          "count": 7,
+          "count": 6,
           "share": 0.4,
           "rank": 27
         },
         {
           "name": "TWiT",
-          "count": 6,
-          "share": 0.4,
+          "count": 5,
+          "share": 0.3,
           "rank": 28
         },
         {
           "name": "This Is Distorted",
-          "count": 6,
-          "share": 0.4,
+          "count": 5,
+          "share": 0.3,
           "rank": 29
         },
         {
@@ -31724,9 +31724,9 @@
           "rank": 31
         },
         {
-          "name": "PodToo",
-          "count": 3,
-          "share": 0.2,
+          "name": "Castbox",
+          "count": 2,
+          "share": 0.1,
           "rank": 32
         },
         {
@@ -31736,25 +31736,25 @@
           "rank": 33
         },
         {
-          "name": "Riverside",
+          "name": "PodToo",
           "count": 2,
           "share": 0.1,
           "rank": 34
         },
         {
-          "name": "Ximalaya",
+          "name": "Riverside",
           "count": 2,
           "share": 0.1,
           "rank": 35
         },
         {
-          "name": "Beamly",
-          "count": 1,
+          "name": "Subsplash",
+          "count": 2,
           "share": 0.1,
           "rank": 36
         },
         {
-          "name": "Castbox",
+          "name": "Beamly",
           "count": 1,
           "share": 0.1,
           "rank": 37
@@ -31808,7 +31808,7 @@
           "rank": 45
         },
         {
-          "name": "Subsplash",
+          "name": "StreamGuys",
           "count": 1,
           "share": 0.1,
           "rank": 46
