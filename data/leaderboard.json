@@ -19981,7 +19981,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/NSM9491972175",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-22",
@@ -47733,7 +47733,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://rss.art19.com/reality-tv-with-mary-payne",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-22",
@@ -51797,7 +51797,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/76089/destinations/338739.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-22",
