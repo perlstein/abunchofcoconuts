@@ -19777,7 +19777,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/jessemichels",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -46379,7 +46379,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.art19.com/zolak-and-bertrand",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -57153,7 +57153,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/60df65853146af00126842af",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -57703,7 +57703,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/681cc905bdc60241406b737f",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -72731,7 +72731,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/wellread/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -74851,7 +74851,7 @@
           "last_published": "2026-12-15",
           "schedule": null,
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": null,
           "podcast_guid": null,
           "metadata_observed_on": null,
@@ -74949,7 +74949,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://www.pulpmx.com/apptabs/z_reraceables.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-23",
@@ -79595,7 +79595,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.transistor.fm/our-daily-bread-podcast",
           "podcast_guid": "034bb89e-0c54-581c-98aa-15c36dc2a9b3",
           "metadata_observed_on": "2026-12-23",
