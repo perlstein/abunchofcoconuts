@@ -1375,7 +1375,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/AUDD4837024827",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
@@ -49342,7 +49342,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/68979/destinations/285550.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
@@ -80719,7 +80719,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.soundcloud.com/users/soundcloud:users:267005031/sounds.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
