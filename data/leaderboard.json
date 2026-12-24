@@ -10740,7 +10740,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/BATTLEGUIDETOURSLTD3169293950",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
@@ -40207,7 +40207,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/87152870-f264-4995-8336-b288010f6b6f/d5c9835a-e621-43b1-9cf2-b288010f6b8f/podcast.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
@@ -50839,7 +50839,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/574115/destinations/4970820.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-24",
@@ -75832,7 +75832,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.podcastmirror.com/higherside-chats",
           "podcast_guid": "9aaebb8e-6f78-5ef3-b248-2b30391c2a15",
           "metadata_observed_on": "2026-12-24",
