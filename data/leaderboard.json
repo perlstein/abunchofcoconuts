@@ -13832,7 +13832,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/GNL2128031227",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -28838,7 +28838,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/9ty_i815",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -30525,7 +30525,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/S9qBMWHu",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -53541,7 +53541,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/17258/destinations/5562.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -55145,7 +55145,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/17994/destinations/10772.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -58553,7 +58553,7 @@
             "trend": "accelerating"
           },
           "rss_video": "mp4",
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://www.dvidshub.net/rss/podcast/91",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -59390,7 +59390,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.soundon.fm/podcasts/c1a556ba-20a8-41a7-b793-1d6b6075e11a.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -60190,7 +60190,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://admin.prayasyougo.org/api/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -60490,7 +60490,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://justinyan.me/feed/podcast",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -62704,7 +62704,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://audioboom.com/channels/5041901.rss",
           "podcast_guid": "023d9ba6-4d47-5865-b60e-ab3dbe5ec74e",
           "metadata_observed_on": "2026-12-25",
@@ -69151,7 +69151,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/podcast.headlinesbook.com/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -70711,7 +70711,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://anchor.fm/s/11bb9da04/podcast/rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -71311,7 +71311,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://anchor.fm/s/11ba18260/podcast/rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -74120,7 +74120,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.buzzsprout.com/1568020.rss",
           "podcast_guid": "512d7af4-ca6f-500d-a02e-af660f68b113",
           "metadata_observed_on": "2026-12-25",
@@ -76228,7 +76228,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://podclubhouse.com/category/tv-pods/gilded-age/feed/",
           "podcast_guid": "bab4bee4-bbb2-5162-85b3-cbf6da1f5834",
           "metadata_observed_on": "2026-12-25",
@@ -83086,7 +83086,7 @@
             "trend": "steady"
           },
           "rss_video": "mp4",
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.twit.tv/twig_video_hd.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
@@ -83144,7 +83144,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.cdnstream1.com/zjb/feed/download/2e/4d/da/2e4ddad1-5414-43b8-a082-6f825eb668a8.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-25",
