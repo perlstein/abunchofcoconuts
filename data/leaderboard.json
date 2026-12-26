@@ -50282,7 +50282,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/115435/destinations/655876.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-26",
@@ -52890,7 +52890,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/622618c7057f3400120d15db",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-26",
@@ -73021,7 +73021,7 @@
           "last_published": "2026-12-25",
           "schedule": null,
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": null,
           "podcast_guid": null,
           "metadata_observed_on": null,
@@ -82504,7 +82504,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://api.substack.com/feed/podcast/4087286/s/189070.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-26",
@@ -83896,7 +83896,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "http://rss.castbox.fm/everest/835b2af25916420d935db0f59f996e6c.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-26",
