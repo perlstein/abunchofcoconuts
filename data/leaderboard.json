@@ -51784,7 +51784,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/543657/destinations/4686552.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-29",
@@ -53792,7 +53792,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.acast.com/public/shows/6aecf5265e56bd617c8cabeb",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-29",
@@ -74375,7 +74375,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://rss.buzzsprout.com/1551448.rss",
           "podcast_guid": "14f940cc-3f28-584b-929d-34c3055766c2",
           "metadata_observed_on": "2026-12-29",
