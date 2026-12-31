@@ -17917,7 +17917,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/IRD8819642917",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-31",
@@ -18067,7 +18067,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/AKTBA1006605000",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-31",
@@ -23477,7 +23477,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.simplecast.com/_XcpUebj",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-31",
@@ -63335,7 +63335,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://shenoto.net/service/api/feed/pousheh",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-31",
@@ -66693,7 +66693,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://anchor.fm/s/7d083a4/podcast/rss",
           "podcast_guid": null,
           "metadata_observed_on": "2026-12-31",
@@ -72489,7 +72489,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.buzzsprout.com/2391600.rss",
           "podcast_guid": "d48c1a4e-83a9-59e5-b05b-aeef6220cc49",
           "metadata_observed_on": "2026-12-31",
@@ -79755,7 +79755,7 @@
             "trend": "slowing"
           },
           "rss_video": null,
-          "apple_video": false,
+          "apple_video": true,
           "resolved_feed_url": "https://media.rss.com/ai-chat-podcast/feed.xml",
           "podcast_guid": "02d6e54d-fc6a-556f-afa6-c3896136500c",
           "metadata_observed_on": "2026-12-31",
