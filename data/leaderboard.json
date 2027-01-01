@@ -59506,7 +59506,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://audioboom.com/channels/5174578.rss",
           "podcast_guid": "20aa2171-5923-5417-b02c-5234e1d6b588",
           "metadata_observed_on": "2027-01-01",
@@ -74000,7 +74000,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://anchor.fm/s/8c62fbb0/podcast/rss",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-01",
@@ -80576,7 +80576,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://rss2.flightcast.com/rw13am97kfn9a0dqhbmo741b.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-01",
