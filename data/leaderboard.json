@@ -16618,7 +16618,7 @@
             "trend": null
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": true,
           "resolved_feed_url": "https://feeds.megaphone.fm/beholdingchristwithnancyguthrie",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-02",
@@ -22618,7 +22618,7 @@
             "trend": "accelerating"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.megaphone.fm/bitchisbetter",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-02",
@@ -56659,7 +56659,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://rss.libsyn.com/shows/19756/destinations/17757.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-02",
@@ -69050,7 +69050,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feed.podbean.com/ayearinthebible/feed.xml",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-02",
@@ -81459,7 +81459,7 @@
             "trend": "steady"
           },
           "rss_video": null,
-          "apple_video": null,
+          "apple_video": false,
           "resolved_feed_url": "https://feeds.soundcloud.com/users/soundcloud:users:361595834/sounds.rss",
           "podcast_guid": null,
           "metadata_observed_on": "2027-01-02",
